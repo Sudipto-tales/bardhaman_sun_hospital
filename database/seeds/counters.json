@@ -1,0 +1,133 @@
+{
+  "table": "counters",
+  "key": "public_id",
+  "refs": {
+    "department_id": [
+      "departments",
+      "slug"
+    ]
+  },
+  "json": [],
+  "rows": [
+    {
+      "public_id": "cnt-beds",
+      "counter_key": "beds",
+      "icon": "fa-bed",
+      "label": "Beds",
+      "value": "204",
+      "suffix": null,
+      "note": "Across 20 units",
+      "scope": "global",
+      "department_id": null,
+      "sort_order": 1
+    },
+    {
+      "public_id": "cnt-doctors",
+      "counter_key": "doctors",
+      "icon": "fa-user-doctor",
+      "label": "Doctors & consultants",
+      "value": 48,
+      "suffix": "+",
+      "note": "18 specialities",
+      "scope": "global",
+      "department_id": null,
+      "sort_order": 2
+    },
+    {
+      "public_id": "cnt-staff",
+      "counter_key": "staff",
+      "icon": "fa-people-group",
+      "label": "Staff",
+      "value": "240",
+      "suffix": null,
+      "note": "Clinical and non-clinical",
+      "scope": "global",
+      "department_id": null,
+      "sort_order": 3
+    },
+    {
+      "public_id": "cnt-years",
+      "counter_key": "years",
+      "icon": "fa-calendar",
+      "label": "Years of service",
+      "value": "11",
+      "suffix": null,
+      "note": "Since 2015",
+      "scope": "global",
+      "department_id": null,
+      "sort_order": 4
+    },
+    {
+      "public_id": "cnt-patients",
+      "counter_key": "patients-year",
+      "icon": "fa-hospital-user",
+      "label": "Patients a year",
+      "value": "96000",
+      "suffix": "+",
+      "note": "Outpatient and inpatient",
+      "scope": "home",
+      "department_id": null,
+      "sort_order": 5
+    },
+    {
+      "public_id": "cnt-emergency",
+      "counter_key": "emergency-year",
+      "icon": "fa-truck-medical",
+      "label": "Emergency arrivals a year",
+      "value": "18400",
+      "suffix": null,
+      "note": "Triaged on arrival",
+      "scope": "home",
+      "department_id": null,
+      "sort_order": 6
+    },
+    {
+      "public_id": "cnt-theatres",
+      "counter_key": "theatres",
+      "icon": "fa-hospital",
+      "label": "Operating theatres",
+      "value": "4",
+      "suffix": null,
+      "note": "One always kept free",
+      "scope": "home",
+      "department_id": null,
+      "sort_order": 7
+    },
+    {
+      "public_id": "cnt-rating",
+      "counter_key": "rating",
+      "icon": "fa-star",
+      "label": "Patient rating",
+      "value": "4.8",
+      "suffix": "/5",
+      "note": "Across 4,300 reviews",
+      "scope": "home",
+      "department_id": null,
+      "sort_order": 8
+    },
+    {
+      "public_id": "cnt-icu",
+      "counter_key": "icu-beds",
+      "icon": "fa-bed-pulse",
+      "label": "ICU beds",
+      "value": "34",
+      "suffix": null,
+      "note": "General, cardiac, neuro, neonatal",
+      "scope": "about",
+      "department_id": null,
+      "sort_order": 9
+    },
+    {
+      "public_id": "cnt-ambulance",
+      "counter_key": "ambulances",
+      "icon": "fa-ambulance",
+      "label": "Ambulances",
+      "value": "6",
+      "suffix": null,
+      "note": "Two advanced life support",
+      "scope": "about",
+      "department_id": null,
+      "sort_order": 10
+    }
+  ]
+}

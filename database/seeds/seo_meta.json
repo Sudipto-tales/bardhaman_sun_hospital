@@ -1,0 +1,340 @@
+{
+  "table": "seo_meta",
+  "key": null,
+  "refs": {
+    "entity_id": [
+      {
+        "doctor": [
+          "doctors",
+          "slug"
+        ],
+        "department": [
+          "departments",
+          "slug"
+        ],
+        "post": [
+          "posts",
+          "slug"
+        ],
+        "page": [
+          "pages",
+          "slug"
+        ]
+      },
+      "entity_type"
+    ]
+  },
+  "json": [],
+  "rows": [
+    {
+      "entity_type": "department",
+      "entity_id": "cardiology",
+      "meta_title": "Cardiology in Bardhaman | The Sun",
+      "meta_description": "A 24/7 cath lab, cardiac ICU and heart-failure clinic in Bardhaman (Burdwan). Three consultant cardiologists at The Sun Hospital.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "cardiologist in Bardhaman, heart hospital Bardhaman, cath lab Burdwan, cardiac ICU Bardhaman, best heart doctor in Bardhaman, angioplasty Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "medicine",
+      "meta_title": "Medicine in Bardhaman | The Sun",
+      "meta_description": "Consultant-led internal medicine, with diabetes, hypertension and asthma clinics, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "physician in Bardhaman, general medicine doctor Burdwan, diabetes doctor Bardhaman, MD medicine Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "orthopedics",
+      "meta_title": "Orthopedics & Spine Surgery in Bardhaman | The Sun",
+      "meta_description": "Joint replacement, spine surgery and 24/7 trauma cover, with day-one physiotherapy, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "orthopedic doctor in Bardhaman, knee replacement Bardhaman, spine surgeon Burdwan, fracture treatment Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "general-surgery",
+      "meta_title": "General & Laparoscopic Surgery in Bardhaman | The Sun",
+      "meta_description": "Laparoscopic gallbladder, hernia and appendix surgery with a 48-hour average stay, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "laparoscopic surgeon in Bardhaman, hernia surgery Burdwan, gallbladder operation Bardhaman, general surgeon Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "gynecology",
+      "meta_title": "Gynecology & Obstetrics in Bardhaman | The Sun",
+      "meta_description": "Antenatal care, 24/7 labour rooms, a Level II nursery and laparoscopic gynae surgery at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "gynecologist in Bardhaman, delivery hospital Burdwan, maternity hospital Bardhaman, best gynae doctor Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "urology",
+      "meta_title": "Urology in Bardhaman | The Sun",
+      "meta_description": "Laser stone surgery, PCNL, TURP and reconstructive urology — most cases endoscopic — at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "urologist in Bardhaman, kidney stone treatment Burdwan, laser stone surgery Bardhaman, prostate surgery Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "nephrology",
+      "meta_title": "Nephrology in Bardhaman | The Sun",
+      "meta_description": "A 16-station dialysis unit running three shifts a day with consultant nephrology cover, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "nephrologist in Bardhaman, dialysis centre Burdwan, kidney doctor Bardhaman, dialysis Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "ent",
+      "meta_title": "E.N.T in Bardhaman | The Sun",
+      "meta_description": "Endoscopic sinus and microscopic ear surgery, audiometry and a voice clinic at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "ENT doctor in Bardhaman, sinus surgery Burdwan, hearing test Bardhaman, tonsil operation Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "neurology",
+      "meta_title": "Neurology & Neuro Surgery in Bardhaman | The Sun",
+      "meta_description": "Neurologists and neurosurgeons on one floor — a 24/7 stroke pathway, neuro ICU and microsurgery at The Sun Hospital, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "neurologist in Bardhaman, neurosurgeon Burdwan, stroke treatment Bardhaman, brain surgery hospital Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "gastroenterology",
+      "meta_title": "Gastroenterology in Bardhaman | The Sun",
+      "meta_description": "Endoscopy, colonoscopy, ERCP and GI surgery in one department, with emergency bleed cover, at The Sun Hospital, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "gastroenterologist in Bardhaman, endoscopy Burdwan, colonoscopy Bardhaman, liver doctor Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "radiology",
+      "meta_title": "Radiology & Imaging in Bardhaman | The Sun",
+      "meta_description": "Digital X-ray, ultrasound, colour Doppler and CT, reported by a consultant radiologist, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "CT scan in Bardhaman, ultrasound centre Burdwan, digital X-ray Bardhaman, doppler test Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "pathology",
+      "meta_title": "Pathology & Laboratory in Bardhaman | The Sun",
+      "meta_description": "Biochemistry, haematology, microbiology and histopathology with same-day reports and home collection, in Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "pathology lab in Bardhaman, blood test Burdwan, home sample collection Bardhaman, biopsy report Bardhaman"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "general-physician",
+      "meta_title": "General Physician in Bardhaman | The Sun",
+      "meta_description": "Walk-in general OPD six days a week, 9 AM to 8 PM, with no appointment needed, at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "general physician in Bardhaman, doctor near me Burdwan, fever treatment Bardhaman, walk-in OPD Bardhaman"
+    },
+    {
+      "entity_type": "post",
+      "entity_id": "blog-post",
+      "meta_title": "The six hours after chest pain — The Sun Hospital",
+      "meta_description": "What happens between the first symptom of a heart attack and the cath lab, and the part of it you control.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "home",
+      "meta_title": "The Sun Hospital, Bardhaman | 24/7 Emergency Care",
+      "meta_description": "The Sun Hospital and Seba Polyclinic, Khoshbagan, Bardhaman — 24-hour hospital, 48 visiting specialists, USG-4D, Doppler and computerised pathology.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "best hospital in Bardhaman, best nursing home in Bardhaman, multispeciality hospital Burdwan, 24x7 emergency hospital Bardhaman, hospital near me Bardhaman, The Sun Hospital"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "about",
+      "meta_title": "About The Sun Hospital, Bardhaman",
+      "meta_description": "A 204-bed multispeciality hospital serving Bardhaman (Burdwan) and the districts around it since 2015 — 20 units, consultant-led clinics and a 24/7 emergency.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "about The Sun Hospital, hospital in Bardhaman since 2015, nursing home Burdwan, 204 bed hospital West Bengal"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "contact",
+      "meta_title": "Contact & Appointments, Bardhaman | The Sun",
+      "meta_description": "Phone numbers, address and directions to The Sun Hospital Unit-1 and Seba Polyclinic, Ramkrishna Road, Khoshbagan, Bardhaman. Emergency line 24/7: 94341 88262.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "hospital contact number Bardhaman, ambulance number Bardhaman, book appointment Bardhaman hospital, emergency hospital Burdwan, The Sun Hospital address"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "careers",
+      "meta_title": "Careers — Hospital Jobs in Bardhaman | The Sun",
+      "meta_description": "Nursing, medical, technician and administrative vacancies at The Sun Hospital, Bardhaman (Burdwan). Salaries benchmarked twice a year.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "hospital jobs in Bardhaman, nursing jobs Burdwan, staff nurse vacancy Bardhaman, medical jobs West Bengal, The Sun Hospital careers"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "departments",
+      "meta_title": "Departments — Multispeciality Care in Bardhaman",
+      "meta_description": "Twelve departments at The Sun Hospital, Bardhaman (Burdwan) — cardiology, neurosurgery, orthopedics, maternity, nephrology, pediatrics and more.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "multispeciality hospital Bardhaman, hospital departments Burdwan, cardiology orthopedics maternity Bardhaman, specialist doctors Bardhaman"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "doctors",
+      "meta_title": "Our Doctors — Consultants in Bardhaman | The Sun",
+      "meta_description": "Meet the consultants of The Sun Hospital, Bardhaman (Burdwan) — cardiology, neurosurgery, orthopedics, obstetrics, nephrology and pediatrics.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "best doctors in Bardhaman, consultants in Burdwan, specialist doctor Bardhaman, cardiologist neurosurgeon orthopedic Bardhaman, doctor appointment Bardhaman"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "facilities",
+      "meta_title": "Facilities — ICU, Theatres & Lab in Bardhaman",
+      "meta_description": "Emergency, intensive care, modular theatres, laboratory, imaging, pharmacy and ambulance services at The Sun Hospital, Bardhaman (Burdwan).",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "ICU hospital Bardhaman, operation theatre Burdwan, pathology lab Bardhaman, digital x-ray and imaging Bardhaman, ambulance service Bardhaman"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "gallery",
+      "meta_title": "Gallery — Photos & Video from The Sun Hospital",
+      "meta_description": "Inside the wards, theatres and laboratory at The Sun Hospital, Bardhaman (Burdwan) — photographs, video and talks from our consultants.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "The Sun Hospital photos, hospital gallery Bardhaman, hospital video Burdwan, ICU photos Bardhaman"
+    },
+    {
+      "entity_type": "page",
+      "entity_id": "blog",
+      "meta_title": "Health Articles from Our Doctors | The Sun",
+      "meta_description": "Plain-language health writing by the consultants of The Sun Hospital, Bardhaman — written or reviewed in the clinic, not syndicated.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": "health articles Bardhaman, doctor health tips Burdwan, medical advice West Bengal, The Sun Hospital blog"
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "dermatology",
+      "meta_title": "Dermatology in Bardhaman | The Sun",
+      "meta_description": "Skin, hair and nail problems, plus confidential care for sexually transmitted infections. Three dermatologists hold clinics at Seba Polyclinic — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "oncology",
+      "meta_title": "Oncology in Bardhaman | The Sun",
+      "meta_description": "Specialist cancer consultations, chemotherapy planning and guidance on radiation treatment, with surgical oncology at — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "endocrinology",
+      "meta_title": "Diabetes & Thyroid in Bardhaman | The Sun",
+      "meta_description": "Sugar, thyroid and hormone disorders, managed by a visiting endocrinologist and consultant physicians who see diabetes every — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "pulmonology",
+      "meta_title": "Chest Medicine in Bardhaman | The Sun",
+      "meta_description": "Asthma, COPD, chest infections and sleep-related breathing problems, with lung-function testing and overnight sleep studies at Seba — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "paediatrics",
+      "meta_title": "Paediatrics in Bardhaman | The Sun",
+      "meta_description": "Care for newborns and children, from the first check-up to childhood illness, with a paediatric surgeon at — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "rheumatology",
+      "meta_title": "Rheumatology in Bardhaman | The Sun",
+      "meta_description": "A monthly rheumatology clinic for arthritis and joint pain that has not settled with ordinary — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "haematology",
+      "meta_title": "Haematology in Bardhaman | The Sun",
+      "meta_description": "Consultation for anaemia, bleeding and clotting problems, and abnormal blood — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    },
+    {
+      "entity_type": "department",
+      "entity_id": "psychiatry",
+      "meta_title": "Neuropsychiatry in Bardhaman | The Sun",
+      "meta_description": "Clinics three days a week for anxiety, depression, sleep problems, memory concerns and behaviour changes that follow neurological — The Sun Hospital, Khoshbagan, Bardhaman.",
+      "og_image": null,
+      "canonical": null,
+      "noindex": 0,
+      "keywords": null
+    }
+  ]
+}

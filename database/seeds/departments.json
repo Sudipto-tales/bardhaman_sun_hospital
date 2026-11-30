@@ -1,0 +1,2538 @@
+{
+  "table": "departments",
+  "key": "slug",
+  "refs": {},
+  "json": [
+    "chips",
+    "primary_cta",
+    "ghost_cta",
+    "intro_body",
+    "checks",
+    "badge",
+    "procedures",
+    "conditions"
+  ],
+  "rows": [
+    {
+      "slug": "cardiology",
+      "name": "Cardiology",
+      "icon": "fa-heart-pulse",
+      "menu_note": "4 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Cardiology &",
+      "title_strong": "Heart Care",
+      "lead": "A round-the-clock cath lab, non-invasive diagnostics and a heart-failure clinic — under one roof, staffed by three consultants.",
+      "chips": [
+        {
+          "text": "24/7 Cath Lab"
+        },
+        {
+          "text": "Door-to-balloon under 60 min"
+        },
+        {
+          "text": "Cardiac ICU — 12 beds"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "Every minute of a cardiac event <strong>is treated like one</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Chest pain is triaged the moment it reaches our door. ECG within ten minutes, troponin at the bedside, and a cath lab team that is already gowning while the report prints."
+        },
+        {
+          "paragraph": "Beyond emergencies, the department runs scheduled clinics for hypertension, arrhythmia, valve disease and post-bypass rehabilitation — so the care does not stop at discharge."
+        }
+      ],
+      "checks": [
+        {
+          "text": "24/7 interventional cover"
+        },
+        {
+          "text": "On-site cardiac ICU"
+        },
+        {
+          "text": "Bedside echo and Doppler"
+        },
+        {
+          "text": "Structured cardiac rehab"
+        },
+        {
+          "text": "Pacemaker & device clinic"
+        },
+        {
+          "text": "Insurance desk on the floor"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-truck-medical",
+        "title": "Chest pain?",
+        "text": "Call +91 94341 88262 — do not drive yourself."
+      },
+      "procedures": [
+        {
+          "icon": "fa-heart-circle-bolt",
+          "title": "Primary Angioplasty",
+          "text": "Emergency stenting for a heart attack in progress, available every hour of the year."
+        },
+        {
+          "icon": "fa-diagram-project",
+          "title": "Coronary Angiography",
+          "text": "Radial-access diagnostic imaging with same-day discharge for most patients."
+        },
+        {
+          "icon": "fa-wave-square",
+          "title": "Echocardiography",
+          "text": "Transthoracic, transesophageal and stress echo reported by the consultant who scanned you."
+        },
+        {
+          "icon": "fa-microchip",
+          "title": "Pacemaker Implantation",
+          "text": "Single, dual-chamber and biventricular devices, with a lifelong follow-up clinic."
+        },
+        {
+          "icon": "fa-person-running",
+          "title": "TMT & Holter",
+          "text": "Treadmill testing and 24-hour rhythm monitoring booked within 48 hours."
+        },
+        {
+          "icon": "fa-heart",
+          "title": "Heart Failure Clinic",
+          "text": "Weekly review, drug titration and fluid management to keep readmissions down."
+        }
+      ],
+      "conditions_title": "Conditions the cardiology team treats",
+      "conditions_lead": "If your symptom is on this list, book the cardiology clinic directly — you do not need a referral from another department first.",
+      "conditions": [
+        {
+          "text": "Coronary artery disease"
+        },
+        {
+          "text": "Heart attack (STEMI / NSTEMI)"
+        },
+        {
+          "text": "Angina"
+        },
+        {
+          "text": "Hypertension"
+        },
+        {
+          "text": "Heart failure"
+        },
+        {
+          "text": "Atrial fibrillation"
+        },
+        {
+          "text": "Valve disease"
+        },
+        {
+          "text": "Cardiomyopathy"
+        },
+        {
+          "text": "High cholesterol"
+        },
+        {
+          "text": "Congenital heart defects"
+        },
+        {
+          "text": "Palpitations"
+        },
+        {
+          "text": "Post-bypass follow-up"
+        }
+      ],
+      "sort_order": 1,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 1,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Medicine",
+      "icon": "fa-stethoscope",
+      "banner": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Internal",
+      "title_strong": "Medicine",
+      "lead": "The department that sees you first when the diagnosis is not obvious — and decides which specialist, if any, you actually need.",
+      "chips": [
+        {
+          "text": "OPD six days a week"
+        },
+        {
+          "text": "Ward cover 24/7"
+        },
+        {
+          "text": "Chronic disease clinics"
+        }
+      ],
+      "intro_title": "Somebody has to look at <strong>the whole patient</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Fever that will not break, weight that keeps falling, a cough into its fourth week — these do not arrive labelled with a department. Internal medicine is where they are worked up properly instead of being passed around."
+        },
+        {
+          "paragraph": "The physicians also run the chronic clinics: diabetes, hypertension, thyroid and asthma, on a fixed follow-up schedule so a stable patient is not sent for the same tests twice a year."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Consultant-led general OPD"
+        },
+        {
+          "text": "Diabetes and hypertension clinics"
+        },
+        {
+          "text": "Inpatient and ICU cover"
+        },
+        {
+          "text": "Infectious disease work-up"
+        },
+        {
+          "text": "Same-block lab and imaging"
+        },
+        {
+          "text": "Referral only where it changes the plan"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-calendar-check",
+        "title": "Fever over five days?",
+        "text": "Book a medicine OPD slot rather than repeating antibiotics."
+      },
+      "procedures": [
+        {
+          "icon": "fa-notes-medical",
+          "title": "General Medicine OPD",
+          "text": "A full history and examination, with the tests that follow from it and no others."
+        },
+        {
+          "icon": "fa-droplet",
+          "title": "Diabetes Clinic",
+          "text": "HbA1c-led review, insulin titration and foot screening on a fixed schedule."
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "title": "Hypertension Clinic",
+          "text": "Ambulatory monitoring, medication review and end-organ assessment."
+        },
+        {
+          "icon": "fa-lungs",
+          "title": "Asthma & COPD Care",
+          "text": "Spirometry, inhaler technique and a written action plan."
+        },
+        {
+          "icon": "fa-bacterium",
+          "title": "Fever & Infection Work-up",
+          "text": "Structured investigation of prolonged fever, including dengue and enteric."
+        },
+        {
+          "icon": "fa-hospital-user",
+          "title": "Inpatient Care",
+          "text": "Ward and ICU management, with the same consultant through the admission."
+        }
+      ],
+      "conditions_title": "Conditions the medicine team treats",
+      "conditions_lead": "If a symptom does not point clearly at one organ, start here. The physician decides what needs a specialist and what does not.",
+      "conditions": [
+        {
+          "text": "Diabetes mellitus"
+        },
+        {
+          "text": "Hypertension"
+        },
+        {
+          "text": "Thyroid disorders"
+        },
+        {
+          "text": "Fever of unknown origin"
+        },
+        {
+          "text": "Dengue & malaria"
+        },
+        {
+          "text": "Anaemia"
+        },
+        {
+          "text": "Asthma & COPD"
+        },
+        {
+          "text": "Liver disease"
+        },
+        {
+          "text": "Electrolyte imbalance"
+        },
+        {
+          "text": "Obesity & metabolic syndrome"
+        },
+        {
+          "text": "Vitamin deficiency"
+        },
+        {
+          "text": "Post-COVID symptoms"
+        }
+      ],
+      "slug": "medicine",
+      "menu_note": "5 Doctors Available",
+      "sort_order": 2,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 1,
+      "tone": null
+    },
+    {
+      "slug": "orthopedics",
+      "name": "Orthopaedics",
+      "icon": "fa-bone",
+      "menu_note": "2 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Orthopedic &",
+      "title_strong": "Spine Surgery",
+      "lead": "Joint replacement, spine surgery, sports injury and trauma care — with physiotherapy starting the day after surgery.",
+      "chips": [
+        {
+          "text": "Laminar-flow theatre"
+        },
+        {
+          "text": "Spine surgery fellowship-trained"
+        },
+        {
+          "text": "Trauma cover 24/7"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "The operation is half the job — <strong>walking again is the other half</strong>",
+      "intro_body": [
+        {
+          "paragraph": "A replaced joint only counts once it is being used. Physiotherapy is booked before surgery, starts the morning after it, and continues as an outpatient course until you are back to your own stairs."
+        },
+        {
+          "paragraph": "Trauma is covered around the clock: fractures are plated or nailed the same admission wherever the soft tissue allows."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Laminar-flow operating theatre"
+        },
+        {
+          "text": "Computer-navigated knee replacement"
+        },
+        {
+          "text": "Arthroscopic sports surgery"
+        },
+        {
+          "text": "On-site physiotherapy gym"
+        },
+        {
+          "text": "Fracture clinic twice weekly"
+        },
+        {
+          "text": "Digital X-ray in the department"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-person-cane",
+        "title": "Free gait assessment",
+        "text": "Walk-in screening every Saturday morning, no appointment."
+      },
+      "procedures": [
+        {
+          "icon": "fa-joint",
+          "title": "Total Knee Replacement",
+          "text": "Navigated implant positioning, with a rehabilitation plan agreed before admission."
+        },
+        {
+          "icon": "fa-person-walking",
+          "title": "Hip Replacement",
+          "text": "Primary and revision arthroplasty using cemented or uncemented implants."
+        },
+        {
+          "icon": "fa-camera",
+          "title": "Arthroscopy",
+          "text": "Keyhole ACL reconstruction, meniscus and rotator-cuff repair."
+        },
+        {
+          "icon": "fa-bone",
+          "title": "Fracture Fixation",
+          "text": "Plating, nailing and external fixation for trauma of any complexity."
+        },
+        {
+          "icon": "fa-hand",
+          "title": "Hand & Wrist Surgery",
+          "text": "Carpal tunnel release, tendon repair and small-joint reconstruction."
+        },
+        {
+          "icon": "fa-child-reaching",
+          "title": "Pediatric Orthopedics",
+          "text": "Club foot, growth-plate injury and limb deformity correction."
+        }
+      ],
+      "conditions_title": "Conditions the orthopedic team treats",
+      "conditions_lead": "Bone, joint, ligament and tendon — from a weekend sports tear to decades of wear.",
+      "conditions": [
+        {
+          "text": "Osteoarthritis"
+        },
+        {
+          "text": "Fractures"
+        },
+        {
+          "text": "ACL tear"
+        },
+        {
+          "text": "Rotator cuff injury"
+        },
+        {
+          "text": "Frozen shoulder"
+        },
+        {
+          "text": "Slipped disc"
+        },
+        {
+          "text": "Sciatica"
+        },
+        {
+          "text": "Osteoporosis"
+        },
+        {
+          "text": "Club foot"
+        },
+        {
+          "text": "Sports injuries"
+        },
+        {
+          "text": "Tennis elbow"
+        },
+        {
+          "text": "Carpal tunnel syndrome"
+        }
+      ],
+      "sort_order": 3,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "slug": "general-surgery",
+      "name": "General & Laparoscopic Surgery",
+      "icon": "fa-user-doctor",
+      "menu_note": "4 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "General &",
+      "title_strong": "Laparoscopic Surgery",
+      "lead": "Keyhole surgery for gallbladder, hernia and appendix — smaller scars, shorter stays.",
+      "chips": [
+        {
+          "text": "Laparoscopic first"
+        },
+        {
+          "text": "48-hour average stay"
+        },
+        {
+          "text": "Emergency theatre 24/7"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "Keyhole wherever <strong>keyhole is the right answer</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Laparoscopic surgery is the default here, not an upgrade. Three small incisions instead of one long one means less pain, a lower infection risk and most patients home inside two days."
+        },
+        {
+          "paragraph": "Open surgery is still the correct choice for some cases, and we will say so plainly rather than convert halfway through for the sake of the brochure."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Laparoscopic gallbladder and hernia"
+        },
+        {
+          "text": "Emergency theatre around the clock"
+        },
+        {
+          "text": "Day-care procedure list"
+        },
+        {
+          "text": "Enhanced recovery protocol"
+        },
+        {
+          "text": "Stoma care and counselling"
+        },
+        {
+          "text": "Wound clinic twice weekly"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-hospital",
+        "title": "Home in two days",
+        "text": "Typical stay for a keyhole gallbladder removal."
+      },
+      "procedures": [
+        {
+          "icon": "fa-droplet",
+          "title": "Laparoscopic Cholecystectomy",
+          "text": "Keyhole gallbladder removal, usually discharged the next morning."
+        },
+        {
+          "icon": "fa-shield-halved",
+          "title": "Hernia Repair",
+          "text": "Mesh repair for inguinal, umbilical and incisional hernias."
+        },
+        {
+          "icon": "fa-bolt",
+          "title": "Appendicectomy",
+          "text": "Emergency keyhole appendix removal, theatre available at any hour."
+        },
+        {
+          "icon": "fa-ring",
+          "title": "Piles & Fistula Surgery",
+          "text": "Stapler haemorrhoidopexy and fistula procedures as day cases."
+        },
+        {
+          "icon": "fa-ribbon",
+          "title": "Breast Lump Surgery",
+          "text": "Biopsy, lumpectomy and mastectomy with oncology coordination."
+        },
+        {
+          "icon": "fa-bandage",
+          "title": "Wound & Abscess Care",
+          "text": "Drainage, debridement and diabetic-foot wound management."
+        }
+      ],
+      "conditions_title": "Conditions the surgical team treats",
+      "conditions_lead": "Abdominal pain that will not settle deserves a surgical opinion — not another course of antacids.",
+      "conditions": [
+        {
+          "text": "Gallstones"
+        },
+        {
+          "text": "Hernia"
+        },
+        {
+          "text": "Appendicitis"
+        },
+        {
+          "text": "Piles"
+        },
+        {
+          "text": "Anal fistula"
+        },
+        {
+          "text": "Breast lumps"
+        },
+        {
+          "text": "Thyroid swelling"
+        },
+        {
+          "text": "Abscess"
+        },
+        {
+          "text": "Diabetic foot"
+        },
+        {
+          "text": "Varicose veins"
+        },
+        {
+          "text": "Lipoma & cysts"
+        },
+        {
+          "text": "Bowel obstruction"
+        }
+      ],
+      "sort_order": 4,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "slug": "gynecology",
+      "name": "Gynecology & Obstetrics",
+      "icon": "fa-person-pregnant",
+      "menu_note": "5 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Gynecology &",
+      "title_strong": "Obstetrics",
+      "lead": "Antenatal care, delivery and gynaecological surgery under one consultant — from the first scan to the first feed, and everything after it.",
+      "chips": [
+        {
+          "text": "Labour rooms 24/7"
+        },
+        {
+          "text": "Level II nursery"
+        },
+        {
+          "text": "Birth companion welcome"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "Nine months of care <strong>from the same faces</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Continuity matters more in maternity than almost anywhere else. The consultant who confirms the pregnancy runs the growth scans, writes the birth plan and is called when labour starts."
+        },
+        {
+          "paragraph": "A birth companion is welcome in the labour room. Ante-natal classes run every second Saturday and cover breathing, feeding and what the first fortnight at home is actually like."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Consultant-led antenatal clinic"
+        },
+        {
+          "text": "Growth and anomaly scans on site"
+        },
+        {
+          "text": "Level II neonatal nursery"
+        },
+        {
+          "text": "Birth companion allowed"
+        },
+        {
+          "text": "Lactation support after discharge"
+        },
+        {
+          "text": "Ante-natal classes fortnightly"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-heart",
+        "title": "Labour room open 24/7",
+        "text": "Come in at any hour — no appointment needed in labour."
+      },
+      "procedures": [
+        {
+          "icon": "fa-stethoscope",
+          "title": "Antenatal Check-ups",
+          "text": "Consultant-led visits on a fixed schedule, with growth tracked at every one."
+        },
+        {
+          "icon": "fa-baby",
+          "title": "Normal & Caesarean Delivery",
+          "text": "Labour rooms staffed around the clock, with a birth companion welcome."
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "title": "High-Risk Pregnancy",
+          "text": "Diabetes, hypertension and twin pregnancies co-managed with medicine."
+        },
+        {
+          "icon": "fa-camera",
+          "title": "Laparoscopic Gynae Surgery",
+          "text": "Keyhole hysterectomy, ovarian cyst and fibroid surgery."
+        },
+        {
+          "icon": "fa-venus",
+          "title": "Menstrual & PCOS Clinic",
+          "text": "Investigation and long-term management of irregular and heavy bleeding."
+        },
+        {
+          "icon": "fa-person-breastfeeding",
+          "title": "Postnatal & Lactation Care",
+          "text": "Review, contraception counselling and lactation support after discharge."
+        }
+      ],
+      "conditions_title": "What the gynecology team looks after",
+      "conditions_lead": "Pregnancy and everything outside it — the same consultant follows a patient through both, so the file never restarts.",
+      "conditions": [
+        {
+          "text": "Routine pregnancy"
+        },
+        {
+          "text": "High-risk pregnancy"
+        },
+        {
+          "text": "Gestational diabetes"
+        },
+        {
+          "text": "Pre-eclampsia"
+        },
+        {
+          "text": "Fibroids"
+        },
+        {
+          "text": "Ovarian cysts"
+        },
+        {
+          "text": "PCOS"
+        },
+        {
+          "text": "Heavy menstrual bleeding"
+        },
+        {
+          "text": "Infertility work-up"
+        },
+        {
+          "text": "Menopause symptoms"
+        },
+        {
+          "text": "Recurrent miscarriage"
+        },
+        {
+          "text": "Postnatal care"
+        }
+      ],
+      "sort_order": 5,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Urology",
+      "icon": "fa-droplet",
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Urology &",
+      "title_strong": "Stone Care",
+      "lead": "Endoscopic stone surgery, prostate care and reconstructive urology — most procedures done without a single open cut.",
+      "chips": [
+        {
+          "text": "Laser stone surgery"
+        },
+        {
+          "text": "Day-care endoscopy"
+        },
+        {
+          "text": "Prostate clinic weekly"
+        }
+      ],
+      "intro_title": "Most stones come out <strong>without opening anything</strong>",
+      "intro_body": [
+        {
+          "paragraph": "A stone is imaged, sized and located before anything is planned. Depending on where it sits, it comes out through the ureteroscope, through a keyhole in the flank, or is broken up from outside — open surgery is the last option, not the first."
+        },
+        {
+          "paragraph": "The other half of the department is the prostate and continence clinic, where an enlarged prostate is measured rather than guessed at, and treated with drugs first where drugs will do."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Holmium laser for stones"
+        },
+        {
+          "text": "Flexible and rigid ureteroscopy"
+        },
+        {
+          "text": "PCNL for large stones"
+        },
+        {
+          "text": "TURP and prostate laser"
+        },
+        {
+          "text": "Uroflowmetry on site"
+        },
+        {
+          "text": "Cancer work-up with pathology"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-triangle-exclamation",
+        "title": "Cannot pass urine?",
+        "text": "Acute retention is an emergency — come in, do not wait for the OPD."
+      },
+      "procedures": [
+        {
+          "icon": "fa-bolt",
+          "title": "Laser Stone Surgery",
+          "text": "Ureteroscopic and laser fragmentation, most patients home the next day."
+        },
+        {
+          "icon": "fa-kit-medical",
+          "title": "PCNL",
+          "text": "Keyhole removal of large kidney stones through a flank tract."
+        },
+        {
+          "icon": "fa-water",
+          "title": "TURP",
+          "text": "Endoscopic resection for an enlarged prostate causing obstruction."
+        },
+        {
+          "icon": "fa-camera",
+          "title": "Cystoscopy",
+          "text": "Diagnostic and therapeutic bladder endoscopy as a day procedure."
+        },
+        {
+          "icon": "fa-diagram-project",
+          "title": "Urethral Reconstruction",
+          "text": "Stricture repair and urethroplasty for narrowed passages."
+        },
+        {
+          "icon": "fa-ribbon",
+          "title": "Uro-Oncology Surgery",
+          "text": "Kidney, bladder and prostate cancer surgery with oncology input."
+        }
+      ],
+      "conditions_title": "Conditions the urology team treats",
+      "conditions_lead": "Kidney, bladder, prostate and the passages between them — in men, women and children.",
+      "conditions": [
+        {
+          "text": "Kidney stones"
+        },
+        {
+          "text": "Ureteric stones"
+        },
+        {
+          "text": "Enlarged prostate"
+        },
+        {
+          "text": "Urinary tract infection"
+        },
+        {
+          "text": "Blood in urine"
+        },
+        {
+          "text": "Urethral stricture"
+        },
+        {
+          "text": "Bladder tumours"
+        },
+        {
+          "text": "Kidney tumours"
+        },
+        {
+          "text": "Incontinence"
+        },
+        {
+          "text": "Hydronephrosis"
+        },
+        {
+          "text": "Male infertility"
+        },
+        {
+          "text": "Undescended testis"
+        }
+      ],
+      "slug": "urology",
+      "menu_note": "1 Doctor Available",
+      "sort_order": 6,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "slug": "nephrology",
+      "name": "Nephrology",
+      "icon": "fa-droplet",
+      "menu_note": "2 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Nephrology &",
+      "title_strong": "Dialysis",
+      "lead": "A 16-station dialysis unit running three shifts a day, with consultant nephrology cover for every chair.",
+      "chips": [
+        {
+          "text": "16 dialysis stations"
+        },
+        {
+          "text": "Three shifts daily"
+        },
+        {
+          "text": "Transplant work-up"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "Chronic care that <strong>fits around a working life</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Dialysis is not a one-off event, it is a schedule someone lives with for years. We run early-morning, afternoon and evening shifts so treatment can sit around a job rather than replace it."
+        },
+        {
+          "paragraph": "The general medicine side handles diabetes, thyroid, infection and the long tail of conditions that do not belong to any single organ specialty."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Three dialysis shifts daily"
+        },
+        {
+          "text": "Isolation stations available"
+        },
+        {
+          "text": "AV fistula creation on site"
+        },
+        {
+          "text": "Transplant work-up and referral"
+        },
+        {
+          "text": "Diabetes and thyroid clinics"
+        },
+        {
+          "text": "Dietician attached to the unit"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-calendar-check",
+        "title": "Regular slot guaranteed",
+        "text": "Fixed weekly chair times for every long-term patient."
+      },
+      "procedures": [
+        {
+          "icon": "fa-droplet",
+          "title": "Haemodialysis",
+          "text": "Bicarbonate dialysis on reverse-osmosis water, with single-use dialysers on request."
+        },
+        {
+          "icon": "fa-house-medical",
+          "title": "Peritoneal Dialysis",
+          "text": "Home-based CAPD, including catheter insertion and family training."
+        },
+        {
+          "icon": "fa-syringe",
+          "title": "Kidney Biopsy",
+          "text": "Ultrasound-guided biopsy with same-day histopathology dispatch."
+        },
+        {
+          "icon": "fa-link",
+          "title": "AV Fistula Surgery",
+          "text": "Access creation and salvage, planned so it matures before you need it."
+        },
+        {
+          "icon": "fa-vial",
+          "title": "Diabetes Clinic",
+          "text": "HbA1c-led review, insulin titration and foot screening in one visit."
+        },
+        {
+          "icon": "fa-notes-medical",
+          "title": "General Medicine OPD",
+          "text": "Fever, infection, thyroid, anaemia — the everyday work of a physician."
+        }
+      ],
+      "conditions_title": "Conditions the nephrology team treats",
+      "conditions_lead": "Kidney disease rarely arrives alone. Nephrology and internal medicine share a floor, so a single visit covers both.",
+      "conditions": [
+        {
+          "text": "Chronic kidney disease"
+        },
+        {
+          "text": "Acute kidney injury"
+        },
+        {
+          "text": "Diabetes mellitus"
+        },
+        {
+          "text": "Hypertension"
+        },
+        {
+          "text": "Nephrotic syndrome"
+        },
+        {
+          "text": "Kidney stones"
+        },
+        {
+          "text": "Urinary infection"
+        },
+        {
+          "text": "Thyroid disorders"
+        },
+        {
+          "text": "Anaemia"
+        },
+        {
+          "text": "Electrolyte imbalance"
+        },
+        {
+          "text": "Fever of unknown origin"
+        },
+        {
+          "text": "Post-transplant follow-up"
+        }
+      ],
+      "sort_order": 7,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "E.N.T",
+      "icon": "fa-ear-listen",
+      "banner": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Ear, Nose &",
+      "title_strong": "Throat",
+      "lead": "Endoscopic sinus and ear surgery, hearing assessment and a voice clinic — for patients from six months old upward.",
+      "chips": [
+        {
+          "text": "Endoscopic sinus surgery"
+        },
+        {
+          "text": "Audiometry on site"
+        },
+        {
+          "text": "Paediatric ENT lists"
+        }
+      ],
+      "intro_title": "A blocked nose for six months <strong>is not a cold</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Long-standing nasal block, recurring ear discharge and a voice that has changed all get looked at directly — with an endoscope in the clinic, at the first visit, rather than after another course of tablets."
+        },
+        {
+          "paragraph": "Hearing is measured, not estimated. Audiometry and tympanometry are in the same corridor as the consulting room, so a child suspected of glue ear leaves with a result the same morning."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Nasal endoscopy in the clinic"
+        },
+        {
+          "text": "Audiometry and tympanometry"
+        },
+        {
+          "text": "Microscopic ear surgery"
+        },
+        {
+          "text": "Paediatric tonsil and grommet lists"
+        },
+        {
+          "text": "Voice and swallowing assessment"
+        },
+        {
+          "text": "Foreign body removal 24/7"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-clock",
+        "title": "Sudden hearing loss",
+        "text": "Treated within 72 hours or not at all — come the same day."
+      },
+      "procedures": [
+        {
+          "icon": "fa-wind",
+          "title": "Endoscopic Sinus Surgery",
+          "text": "FESS for chronic sinusitis and polyps, through the nostril with no external scar."
+        },
+        {
+          "icon": "fa-ear-deaf",
+          "title": "Tympanoplasty",
+          "text": "Microscopic repair of a perforated eardrum, with hearing reconstruction."
+        },
+        {
+          "icon": "fa-lungs",
+          "title": "Tonsillectomy & Adenoidectomy",
+          "text": "Day-case surgery for recurrent infection and obstructed breathing in children."
+        },
+        {
+          "icon": "fa-microphone",
+          "title": "Voice & Laryngeal Surgery",
+          "text": "Microlaryngeal surgery for nodules, polyps and persistent hoarseness."
+        },
+        {
+          "icon": "fa-nose",
+          "title": "Septoplasty",
+          "text": "Correction of a deviated septum where the block is structural."
+        },
+        {
+          "icon": "fa-hand-dots",
+          "title": "Neck Lump Surgery",
+          "text": "Excision and biopsy of salivary, thyroglossal and lymph node swellings."
+        }
+      ],
+      "conditions_title": "Conditions the E.N.T team treats",
+      "conditions_lead": "Ear, nose, throat, voice and the neck — for adults and for children, on separate lists.",
+      "conditions": [
+        {
+          "text": "Chronic sinusitis"
+        },
+        {
+          "text": "Nasal polyps"
+        },
+        {
+          "text": "Deviated septum"
+        },
+        {
+          "text": "Eardrum perforation"
+        },
+        {
+          "text": "Hearing loss"
+        },
+        {
+          "text": "Vertigo"
+        },
+        {
+          "text": "Tonsillitis"
+        },
+        {
+          "text": "Adenoid enlargement"
+        },
+        {
+          "text": "Hoarse voice"
+        },
+        {
+          "text": "Snoring & sleep apnoea"
+        },
+        {
+          "text": "Neck swellings"
+        },
+        {
+          "text": "Foreign body in ear or nose"
+        }
+      ],
+      "slug": "ent",
+      "menu_note": "4 Doctors Available",
+      "sort_order": 8,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "slug": "neurology",
+      "name": "Neurology & Neuro Surgery",
+      "icon": "fa-brain",
+      "menu_note": "5 Doctors Available",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Neurology &",
+      "title_strong": "Neuro Surgery",
+      "lead": "Neurologists and neurosurgeons on one floor — stroke, epilepsy and headache clinics alongside microsurgery and a neuro ICU.",
+      "chips": [
+        {
+          "text": "Neuro ICU — 8 beds"
+        },
+        {
+          "text": "Operating microscope"
+        },
+        {
+          "text": "Stroke pathway 24/7"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "Precision work, <strong>on the most delicate tissue there is</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Neurosurgery leaves no margin for approximation. Every case is planned on thin-slice imaging, executed under the microscope and recovered in an ICU staffed by nurses trained only in neuro care."
+        },
+        {
+          "paragraph": "Suspected stroke bypasses the queue entirely: CT within twenty minutes of arrival, thrombolysis decision made by the consultant on call."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Neuro-navigation system"
+        },
+        {
+          "text": "Intra-operative monitoring"
+        },
+        {
+          "text": "24/7 stroke pathway"
+        },
+        {
+          "text": "Minimally invasive spine surgery"
+        },
+        {
+          "text": "Epilepsy and headache clinic"
+        },
+        {
+          "text": "On-site physiotherapy"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-bolt",
+        "title": "Stroke is time-critical",
+        "text": "Face drooping or slurred speech — come straight to Emergency."
+      },
+      "procedures": [
+        {
+          "icon": "fa-brain",
+          "title": "Craniotomy",
+          "text": "Tumour, haematoma and aneurysm surgery under the operating microscope."
+        },
+        {
+          "icon": "fa-bone",
+          "title": "Spinal Fusion",
+          "text": "Instrumented fusion for instability, deformity and degenerative collapse."
+        },
+        {
+          "icon": "fa-scissors",
+          "title": "Microdiscectomy",
+          "text": "Keyhole removal of a herniated disc, most patients walking the same evening."
+        },
+        {
+          "icon": "fa-droplet",
+          "title": "VP Shunt",
+          "text": "Hydrocephalus management for infants and adults, with a programmable valve."
+        },
+        {
+          "icon": "fa-hand-dots",
+          "title": "Nerve Decompression",
+          "text": "Carpal tunnel, ulnar nerve and other entrapment releases as day surgery."
+        },
+        {
+          "icon": "fa-head-side-virus",
+          "title": "Head Injury Care",
+          "text": "Trauma protocol from resuscitation through ICU to rehabilitation."
+        }
+      ],
+      "conditions_title": "Conditions the neuro team treats",
+      "conditions_lead": "Brain, spine and peripheral nerve — assessed by the physicians and the surgeons together, so surgery is offered only where it is the answer.",
+      "conditions": [
+        {
+          "text": "Brain tumours"
+        },
+        {
+          "text": "Stroke"
+        },
+        {
+          "text": "Slipped disc"
+        },
+        {
+          "text": "Spinal stenosis"
+        },
+        {
+          "text": "Head injury"
+        },
+        {
+          "text": "Hydrocephalus"
+        },
+        {
+          "text": "Epilepsy"
+        },
+        {
+          "text": "Trigeminal neuralgia"
+        },
+        {
+          "text": "Sciatica"
+        },
+        {
+          "text": "Spinal cord injury"
+        },
+        {
+          "text": "Aneurysm"
+        },
+        {
+          "text": "Chronic headache"
+        }
+      ],
+      "sort_order": 9,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Gastroenterology",
+      "icon": "fa-stomach",
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Gastroenterology &",
+      "title_strong": "GI Surgery",
+      "lead": "Endoscopy, liver care and GI surgery in one department — diagnostic scope in the morning, therapeutic list the same afternoon.",
+      "chips": [
+        {
+          "text": "Endoscopy suite daily"
+        },
+        {
+          "text": "Emergency GI bleed cover"
+        },
+        {
+          "text": "Liver clinic weekly"
+        }
+      ],
+      "intro_title": "The scope answers in minutes <strong>what a scan guesses at</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Upper GI endoscopy and colonoscopy run every working day, with sedation and same-day discharge. A bleed that arrives overnight gets scoped on arrival rather than at the next morning list."
+        },
+        {
+          "paragraph": "Medical and surgical gastroenterology sit together. A patient with gallstones, a stricture or a suspected tumour is seen by both, once, instead of being referred back and forth."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Upper GI endoscopy and colonoscopy"
+        },
+        {
+          "text": "Therapeutic ERCP"
+        },
+        {
+          "text": "Emergency scope for GI bleeding"
+        },
+        {
+          "text": "Liver clinic with fibroscan referral"
+        },
+        {
+          "text": "Histopathology in the same block"
+        },
+        {
+          "text": "Joint medical and surgical review"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-droplet",
+        "title": "Blood in vomit or stool",
+        "text": "A GI bleed is an emergency at any hour — do not wait for the OPD."
+      },
+      "procedures": [
+        {
+          "icon": "fa-camera",
+          "title": "Upper GI Endoscopy",
+          "text": "Diagnostic and therapeutic gastroscopy, with biopsy where it is needed."
+        },
+        {
+          "icon": "fa-diagram-project",
+          "title": "Colonoscopy",
+          "text": "Full colonic examination with polypectomy in the same sitting."
+        },
+        {
+          "icon": "fa-droplet",
+          "title": "ERCP",
+          "text": "Stone removal and stenting for blocked bile and pancreatic ducts."
+        },
+        {
+          "icon": "fa-liver",
+          "title": "Liver Clinic",
+          "text": "Hepatitis, fatty liver and cirrhosis followed on a fixed review schedule."
+        },
+        {
+          "icon": "fa-scissors",
+          "title": "GI Surgery",
+          "text": "Laparoscopic and open surgery for gallbladder, hernia and bowel disease."
+        },
+        {
+          "icon": "fa-ribbon",
+          "title": "GI Cancer Work-up",
+          "text": "Staging, biopsy and multidisciplinary planning for digestive tract tumours."
+        }
+      ],
+      "conditions_title": "Conditions the gastroenterology team treats",
+      "conditions_lead": "Anything from the mouth to the anus, plus the liver and pancreas — investigated properly rather than treated as acidity.",
+      "conditions": [
+        {
+          "text": "Acid reflux & GERD"
+        },
+        {
+          "text": "Peptic ulcer"
+        },
+        {
+          "text": "Gallstones"
+        },
+        {
+          "text": "Fatty liver"
+        },
+        {
+          "text": "Hepatitis B & C"
+        },
+        {
+          "text": "Cirrhosis"
+        },
+        {
+          "text": "Irritable bowel syndrome"
+        },
+        {
+          "text": "Inflammatory bowel disease"
+        },
+        {
+          "text": "Chronic constipation"
+        },
+        {
+          "text": "GI bleeding"
+        },
+        {
+          "text": "Pancreatitis"
+        },
+        {
+          "text": "Difficulty swallowing"
+        }
+      ],
+      "slug": "gastroenterology",
+      "menu_note": "2 Doctors Available",
+      "sort_order": 10,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Radiology & Imaging",
+      "icon": "fa-x-ray",
+      "banner": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Radiology &",
+      "title_strong": "Imaging",
+      "lead": "Digital X-ray, ultrasound, Doppler and CT, reported by a consultant radiologist rather than by a technician.",
+      "chips": [
+        {
+          "text": "Consultant-reported"
+        },
+        {
+          "text": "Same-day reports"
+        },
+        {
+          "text": "Portable X-ray to the ward"
+        }
+      ],
+      "intro_title": "An image is worth nothing <strong>until somebody reads it properly</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Every study is reported by a radiologist, and a finding that changes management is phoned to the treating doctor rather than left in a queue. Prior films are pulled and compared before the report is signed."
+        },
+        {
+          "paragraph": "Imaging runs alongside the clinics rather than after them: a patient sent from OPD for an ultrasound is usually back with the report inside the same visit."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Consultant radiologist reporting"
+        },
+        {
+          "text": "Digital X-ray with low dose"
+        },
+        {
+          "text": "Ultrasound and colour Doppler"
+        },
+        {
+          "text": "CT with contrast studies"
+        },
+        {
+          "text": "Portable X-ray for ward patients"
+        },
+        {
+          "text": "Reports by WhatsApp and email"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-mobile-screen",
+        "title": "Reports on your phone",
+        "text": "Sent by WhatsApp the moment the radiologist signs them."
+      },
+      "procedures": [
+        {
+          "icon": "fa-x-ray",
+          "title": "Digital X-Ray",
+          "text": "Chest, spine and limb radiography with immediate digital review."
+        },
+        {
+          "icon": "fa-wave-square",
+          "title": "Ultrasound",
+          "text": "Abdomen, pelvis, obstetric and small-parts scanning."
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "title": "Colour Doppler",
+          "text": "Arterial and venous studies for the limbs, neck and abdomen."
+        },
+        {
+          "icon": "fa-circle-notch",
+          "title": "CT Scan",
+          "text": "Plain and contrast studies, including emergency head and chest imaging."
+        },
+        {
+          "icon": "fa-syringe",
+          "title": "Guided Procedures",
+          "text": "Ultrasound-guided aspiration and biopsy, with pathology in the same block."
+        },
+        {
+          "icon": "fa-hospital-user",
+          "title": "Bedside Imaging",
+          "text": "Portable X-ray and ultrasound for ICU and immobile patients."
+        }
+      ],
+      "conditions_title": "What imaging is used for",
+      "conditions_lead": "Most studies can be booked directly at the front desk with a prescription. Fasting and full-bladder instructions are given at booking.",
+      "conditions": [
+        {
+          "text": "Chest infection"
+        },
+        {
+          "text": "Fractures"
+        },
+        {
+          "text": "Abdominal pain"
+        },
+        {
+          "text": "Pregnancy scans"
+        },
+        {
+          "text": "Kidney stones"
+        },
+        {
+          "text": "Gallstones"
+        },
+        {
+          "text": "Head injury"
+        },
+        {
+          "text": "Stroke assessment"
+        },
+        {
+          "text": "Deep vein thrombosis"
+        },
+        {
+          "text": "Thyroid nodules"
+        },
+        {
+          "text": "Liver disease"
+        },
+        {
+          "text": "Pre-operative work-up"
+        }
+      ],
+      "slug": "radiology",
+      "menu_note": "USG-4D & Doppler",
+      "sort_order": 11,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "slug": "pathology",
+      "name": "Pathology & Laboratory",
+      "icon": "fa-microscope",
+      "menu_note": "Computerised pathology",
+      "show_in_menu": 1,
+      "banner": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Pathology &",
+      "title_strong": "Laboratory",
+      "lead": "Biochemistry, haematology, microbiology and histopathology in one block — most reports back the same day, delivered to your phone.",
+      "chips": [
+        {
+          "text": "Same-day reports"
+        },
+        {
+          "text": "Home sample collection"
+        },
+        {
+          "text": "Reports by WhatsApp"
+        }
+      ],
+      "primary_cta": null,
+      "ghost_cta": null,
+      "intro_title": "A result you can act on <strong>before the day is out</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Waiting three days for a blood report delays every decision that depends on it. Routine biochemistry and haematology are released within six hours, and critical values are phoned to the treating doctor immediately."
+        },
+        {
+          "paragraph": "Samples can be collected at home for anyone within eight kilometres — useful for elderly patients and anyone on a dialysis schedule."
+        }
+      ],
+      "checks": [
+        {
+          "text": "NABL-standard quality control"
+        },
+        {
+          "text": "Home sample collection"
+        },
+        {
+          "text": "Reports by WhatsApp and email"
+        },
+        {
+          "text": "Digital X-ray and ultrasound"
+        },
+        {
+          "text": "ECG and echo on site"
+        },
+        {
+          "text": "Critical values phoned immediately"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-mobile-screen",
+        "title": "Reports on your phone",
+        "text": "Delivered by WhatsApp the moment they are verified."
+      },
+      "procedures": [
+        {
+          "icon": "fa-vial",
+          "title": "Blood Chemistry",
+          "text": "Liver, kidney, lipid and glucose panels with internal quality control on every run."
+        },
+        {
+          "icon": "fa-droplet",
+          "title": "Haematology",
+          "text": "Full blood counts, coagulation studies and peripheral smear review."
+        },
+        {
+          "icon": "fa-bacterium",
+          "title": "Microbiology",
+          "text": "Culture and sensitivity for blood, urine, sputum and wound swabs."
+        },
+        {
+          "icon": "fa-microscope",
+          "title": "Histopathology",
+          "text": "Tissue diagnosis and reporting of surgical and biopsy specimens."
+        },
+        {
+          "icon": "fa-syringe",
+          "title": "Cytology & FNAC",
+          "text": "Fine-needle aspiration of lumps, reported by the pathologist who sampled them."
+        },
+        {
+          "icon": "fa-house-medical",
+          "title": "Home Collection",
+          "text": "Sample collection at home within 8 km, with reports sent the same day."
+        }
+      ],
+      "conditions_title": "Popular test packages",
+      "conditions_lead": "Packages are priced as a bundle and can be booked without a prescription. Fasting requirements are texted the evening before.",
+      "conditions": [
+        {
+          "text": "Full body check-up"
+        },
+        {
+          "text": "Diabetes panel"
+        },
+        {
+          "text": "Thyroid profile"
+        },
+        {
+          "text": "Lipid profile"
+        },
+        {
+          "text": "Liver function"
+        },
+        {
+          "text": "Kidney function"
+        },
+        {
+          "text": "Anaemia panel"
+        },
+        {
+          "text": "Vitamin D & B12"
+        },
+        {
+          "text": "Pre-employment check"
+        },
+        {
+          "text": "Pregnancy profile"
+        },
+        {
+          "text": "Cardiac markers"
+        },
+        {
+          "text": "Fever panel"
+        }
+      ],
+      "sort_order": 12,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "General Physician",
+      "icon": "fa-user-doctor",
+      "banner": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "General",
+      "title_strong": "Physician",
+      "lead": "The first door of the hospital — open six days a week, no appointment needed, for everything that has not been given a name yet.",
+      "chips": [
+        {
+          "text": "Walk-in OPD"
+        },
+        {
+          "text": "Six days a week"
+        },
+        {
+          "text": "Referral where it is needed"
+        }
+      ],
+      "intro_title": "Start here <strong>when you are not sure where to start</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Most illness does not announce which specialist it belongs to. The general physicians see whoever walks in, work out what is actually going on, and treat it themselves where treating it themselves is right."
+        },
+        {
+          "paragraph": "They are also the department that follows the ordinary things properly — a blood pressure that needs checking every month, a course of tablets that needs reviewing, a health check that needs explaining line by line."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Walk-in consultation six days a week"
+        },
+        {
+          "text": "Health check-up review"
+        },
+        {
+          "text": "Vaccination and travel advice"
+        },
+        {
+          "text": "Blood pressure and sugar monitoring"
+        },
+        {
+          "text": "Minor procedures and dressings"
+        },
+        {
+          "text": "Referral with a written summary"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": {
+        "icon": "fa-door-open",
+        "title": "No appointment needed",
+        "text": "General OPD runs 9 AM to 8 PM, Monday to Saturday."
+      },
+      "procedures": [
+        {
+          "icon": "fa-stethoscope",
+          "title": "General Consultation",
+          "text": "History, examination and a plan — with tests ordered only where they change it."
+        },
+        {
+          "icon": "fa-clipboard-check",
+          "title": "Health Check-up Review",
+          "text": "Your package report explained line by line, with what to do about each finding."
+        },
+        {
+          "icon": "fa-syringe",
+          "title": "Vaccination",
+          "text": "Adult and travel immunisation, with a record card you keep."
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "title": "Chronic Disease Follow-up",
+          "text": "Monthly review of blood pressure, sugar and long-term medication."
+        },
+        {
+          "icon": "fa-bandage",
+          "title": "Minor Procedures",
+          "text": "Dressings, suturing, abscess drainage and foreign body removal."
+        },
+        {
+          "icon": "fa-file-medical",
+          "title": "Fitness & Medical Certificates",
+          "text": "Pre-employment and fitness assessments issued the same day."
+        }
+      ],
+      "conditions_title": "What the general physician sees",
+      "conditions_lead": "If it is none of the below, come anyway — sorting out which department you need is part of the job.",
+      "conditions": [
+        {
+          "text": "Fever"
+        },
+        {
+          "text": "Cough & cold"
+        },
+        {
+          "text": "Body ache"
+        },
+        {
+          "text": "Acidity"
+        },
+        {
+          "text": "Headache"
+        },
+        {
+          "text": "Weakness & fatigue"
+        },
+        {
+          "text": "High blood pressure"
+        },
+        {
+          "text": "High blood sugar"
+        },
+        {
+          "text": "Skin rashes"
+        },
+        {
+          "text": "Minor injuries"
+        },
+        {
+          "text": "Allergies"
+        },
+        {
+          "text": "General weakness in the elderly"
+        }
+      ],
+      "slug": "general-physician",
+      "menu_note": "2 Doctors Available",
+      "sort_order": 13,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Dermatology",
+      "icon": "fa-hand-dots",
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Skin &",
+      "title_strong": "Venereal Diseases",
+      "lead": "Skin, hair and nail problems, plus confidential care for sexually transmitted infections. Three dermatologists hold clinics at Seba Polyclinic through the week.",
+      "chips": [
+        {
+          "text": "Clinics six days a week"
+        },
+        {
+          "text": "Confidential STI care"
+        },
+        {
+          "text": "Hair & nail problems"
+        }
+      ],
+      "intro_title": "Most skin problems need a diagnosis, <strong>not another cream</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Rashes, itching, acne and pigment changes are easy to treat wrongly with an over-the-counter tube. A dermatologist looks first, tests where needed, and treats the cause."
+        },
+        {
+          "paragraph": "Venereal diseases are seen in the same clinic, privately and without judgement."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Acne and scarring"
+        },
+        {
+          "text": "Eczema and psoriasis"
+        },
+        {
+          "text": "Fungal infections"
+        },
+        {
+          "text": "Hair fall and dandruff"
+        },
+        {
+          "text": "Pigmentation and vitiligo"
+        },
+        {
+          "text": "STI testing and treatment"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-user-doctor",
+          "title": "Skin Consultation",
+          "text": "Diagnosis and treatment of rashes, infections and chronic skin disease."
+        },
+        {
+          "icon": "fa-scissors",
+          "title": "Hair & Nail Clinic",
+          "text": "Assessment of hair fall, scalp conditions and nail disorders."
+        },
+        {
+          "icon": "fa-shield-heart",
+          "title": "STI Clinic",
+          "text": "Private testing and treatment for sexually transmitted infections."
+        }
+      ],
+      "conditions_title": "Conditions we see",
+      "conditions_lead": "Bring any creams or tablets you have already tried — it helps the doctor decide what to change.",
+      "conditions": [
+        {
+          "text": "Acne"
+        },
+        {
+          "text": "Eczema"
+        },
+        {
+          "text": "Psoriasis"
+        },
+        {
+          "text": "Ringworm"
+        },
+        {
+          "text": "Urticaria"
+        },
+        {
+          "text": "Vitiligo"
+        },
+        {
+          "text": "Hair loss"
+        },
+        {
+          "text": "Warts"
+        },
+        {
+          "text": "STIs"
+        }
+      ],
+      "slug": "dermatology",
+      "menu_note": "3 Doctors Available",
+      "sort_order": 14,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Oncology",
+      "icon": "fa-ribbon",
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Cancer",
+      "title_strong": "Care",
+      "lead": "Specialist cancer consultations, chemotherapy planning and guidance on radiation treatment, with surgical oncology at Unit-1.",
+      "chips": [
+        {
+          "text": "Medical oncology"
+        },
+        {
+          "text": "Chemotherapy"
+        },
+        {
+          "text": "Cancer surgery"
+        }
+      ],
+      "intro_title": "A cancer plan starts with <strong>the right diagnosis</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Every plan begins with confirming the type and stage of the cancer — biopsy, pathology and imaging. The oncologist then explains the options in plain language: surgery, chemotherapy, radiation, or a combination."
+        },
+        {
+          "paragraph": "Where radiation is needed, the team advises on it and arranges the referral."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Diagnosis and staging"
+        },
+        {
+          "text": "Chemotherapy planning"
+        },
+        {
+          "text": "Radiation advice and referral"
+        },
+        {
+          "text": "Cancer surgery"
+        },
+        {
+          "text": "Follow-up and surveillance"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-stethoscope",
+          "title": "Oncology Consultation",
+          "text": "Review of reports, staging and a written treatment plan."
+        },
+        {
+          "icon": "fa-syringe",
+          "title": "Chemotherapy",
+          "text": "Planning and supervision of chemotherapy courses."
+        },
+        {
+          "icon": "fa-kit-medical",
+          "title": "Cancer Surgery",
+          "text": "Surgical removal of tumours, including laparoscopic approaches."
+        }
+      ],
+      "conditions_title": "Cancers we treat",
+      "conditions_lead": "Bring every report, biopsy slide and scan you have — the first visit is spent reading them.",
+      "conditions": [
+        {
+          "text": "Breast"
+        },
+        {
+          "text": "Mouth & throat"
+        },
+        {
+          "text": "Stomach & bowel"
+        },
+        {
+          "text": "Lung"
+        },
+        {
+          "text": "Cervix & uterus"
+        },
+        {
+          "text": "Blood cancers"
+        }
+      ],
+      "slug": "oncology",
+      "menu_note": "3 Doctors Available",
+      "sort_order": 15,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Diabetes & Thyroid",
+      "icon": "fa-droplet",
+      "banner": "https://images.unsplash.com/photo-1498551172505-8ee7ad69f235?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Diabetes, Thyroid",
+      "title_strong": "& Hormones",
+      "lead": "Sugar, thyroid and hormone disorders, managed by a visiting endocrinologist and consultant physicians who see diabetes every day.",
+      "chips": [
+        {
+          "text": "Diabetes clinic"
+        },
+        {
+          "text": "Thyroid disorders"
+        },
+        {
+          "text": "Hormone specialist monthly"
+        }
+      ],
+      "intro_title": "Sugar control is <strong>a long game</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Diabetes and thyroid disease rarely need dramatic treatment. They need steady numbers, regular reviews and early checks for complications."
+        },
+        {
+          "paragraph": "Blood tests are done at Seba Polyclinic's computerised pathology lab, so results are ready for your consultation."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Type 1 and Type 2 diabetes"
+        },
+        {
+          "text": "Starting and adjusting insulin"
+        },
+        {
+          "text": "Thyroid disorders"
+        },
+        {
+          "text": "PCOS and hormone imbalance"
+        },
+        {
+          "text": "Weight and metabolic risk"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-droplet",
+          "title": "Diabetes Review",
+          "text": "Sugar, HbA1c and medication review with a complication check."
+        },
+        {
+          "icon": "fa-vial",
+          "title": "Thyroid Clinic",
+          "text": "Diagnosis and dose adjustment for under- and over-active thyroid."
+        },
+        {
+          "icon": "fa-venus-mars",
+          "title": "Hormone Clinic",
+          "text": "PCOS, growth and other hormone problems — monthly specialist visit."
+        }
+      ],
+      "conditions_title": "Conditions we manage",
+      "conditions_lead": "Come fasting if you need a sugar test on the same visit.",
+      "conditions": [
+        {
+          "text": "Diabetes"
+        },
+        {
+          "text": "Hypothyroidism"
+        },
+        {
+          "text": "Hyperthyroidism"
+        },
+        {
+          "text": "Goitre"
+        },
+        {
+          "text": "PCOS"
+        },
+        {
+          "text": "Obesity"
+        }
+      ],
+      "slug": "endocrinology",
+      "menu_note": "3 Doctors Available",
+      "sort_order": 16,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Chest Medicine",
+      "icon": "fa-lungs",
+      "banner": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Chest",
+      "title_strong": "Medicine",
+      "lead": "Asthma, COPD, chest infections and sleep-related breathing problems, with lung-function testing and overnight sleep studies at Seba Polyclinic.",
+      "chips": [
+        {
+          "text": "PFT on site"
+        },
+        {
+          "text": "Sleep study"
+        },
+        {
+          "text": "Critical-care physicians"
+        }
+      ],
+      "intro_title": "Breathlessness has many causes — <strong>find which one</strong>",
+      "intro_body": [
+        {
+          "paragraph": "A cough that will not settle or breath that runs short on the stairs can come from the lungs, the heart or the blood. The chest physician sorts out which, with a lung-function test where needed."
+        },
+        {
+          "paragraph": "Loud snoring with daytime sleepiness is checked with an overnight sleep study."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Asthma and COPD"
+        },
+        {
+          "text": "Chest infections and TB work-up"
+        },
+        {
+          "text": "Persistent cough"
+        },
+        {
+          "text": "Snoring and sleep apnoea"
+        },
+        {
+          "text": "Breathlessness evaluation"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-lungs",
+          "title": "Pulmonary Function Test",
+          "text": "Measures lung capacity and airflow for asthma and COPD."
+        },
+        {
+          "icon": "fa-bed",
+          "title": "Polysomnography",
+          "text": "Overnight sleep study for snoring and sleep apnoea."
+        },
+        {
+          "icon": "fa-heart-pulse",
+          "title": "Critical Care",
+          "text": "Physicians experienced in severe chest infection and respiratory failure."
+        }
+      ],
+      "conditions_title": "Conditions we see",
+      "conditions_lead": "Bring your inhalers to the visit so the technique can be checked.",
+      "conditions": [
+        {
+          "text": "Asthma"
+        },
+        {
+          "text": "COPD"
+        },
+        {
+          "text": "Pneumonia"
+        },
+        {
+          "text": "Tuberculosis"
+        },
+        {
+          "text": "Sleep apnoea"
+        },
+        {
+          "text": "Chronic cough"
+        }
+      ],
+      "slug": "pulmonology",
+      "menu_note": "3 Doctors Available",
+      "sort_order": 17,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Paediatrics",
+      "icon": "fa-baby",
+      "banner": "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Child &",
+      "title_strong": "Newborn Care",
+      "lead": "Care for newborns and children, from the first check-up to childhood illness, with a paediatric surgeon at Unit-1.",
+      "chips": [
+        {
+          "text": "Newborn care"
+        },
+        {
+          "text": "Child specialist clinic"
+        },
+        {
+          "text": "Paediatric surgery"
+        }
+      ],
+      "intro_title": "Children are not <strong>small adults</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Doses, tests and even normal values differ in a child. The paediatrician sees children only, and knows when a fever can be watched and when it cannot."
+        },
+        {
+          "paragraph": "When a child needs an operation, a paediatric surgeon carries it out — laparoscopically where possible."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Newborn check-ups"
+        },
+        {
+          "text": "Fever and infections"
+        },
+        {
+          "text": "Growth and nutrition"
+        },
+        {
+          "text": "Vaccination advice"
+        },
+        {
+          "text": "Paediatric and laparoscopic surgery"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-baby",
+          "title": "Newborn Care",
+          "text": "Examination, feeding support and jaundice checks in the first weeks."
+        },
+        {
+          "icon": "fa-child",
+          "title": "Child Specialist Clinic",
+          "text": "Illness, growth and development reviews."
+        },
+        {
+          "icon": "fa-kit-medical",
+          "title": "Paediatric Surgery",
+          "text": "Hernia, undescended testis and other childhood operations."
+        }
+      ],
+      "conditions_title": "Conditions we see",
+      "conditions_lead": "A child who is drowsy, breathing fast or not feeding is an emergency — come straight in.",
+      "conditions": [
+        {
+          "text": "Fever"
+        },
+        {
+          "text": "Diarrhoea"
+        },
+        {
+          "text": "Cough & cold"
+        },
+        {
+          "text": "Newborn jaundice"
+        },
+        {
+          "text": "Poor weight gain"
+        },
+        {
+          "text": "Hernia"
+        }
+      ],
+      "slug": "paediatrics",
+      "menu_note": "3 Doctors Available",
+      "sort_order": 18,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Rheumatology",
+      "icon": "fa-bone",
+      "banner": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Bone &",
+      "title_strong": "Joint Pain",
+      "lead": "A monthly rheumatology clinic for arthritis and joint pain that has not settled with ordinary treatment.",
+      "chips": [
+        {
+          "text": "Monthly specialist clinic"
+        },
+        {
+          "text": "Arthritis care"
+        },
+        {
+          "text": "Autoimmune disease"
+        }
+      ],
+      "intro_title": "Joint pain that keeps coming back <strong>needs a reason</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Swollen, stiff joints — especially in the morning — are often inflammatory arthritis, which painkillers alone will not control."
+        },
+        {
+          "paragraph": "The rheumatologist confirms the cause with blood tests and starts treatment that protects the joints."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Rheumatoid arthritis"
+        },
+        {
+          "text": "Gout"
+        },
+        {
+          "text": "Ankylosing spondylitis"
+        },
+        {
+          "text": "Lupus and connective-tissue disease"
+        },
+        {
+          "text": "Chronic joint pain"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1551076805-e1869033e561?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-bone",
+          "title": "Arthritis Clinic",
+          "text": "Diagnosis and long-term treatment of inflammatory arthritis."
+        },
+        {
+          "icon": "fa-vial",
+          "title": "Autoimmune Work-up",
+          "text": "Blood tests for lupus, RA factor and related conditions."
+        }
+      ],
+      "conditions_title": "Conditions we treat",
+      "conditions_lead": "Clinic days are printed on each doctor's card. Call 96358 86822 between 4 and 6 PM to book a slot.",
+      "conditions": [
+        {
+          "text": "Rheumatoid arthritis"
+        },
+        {
+          "text": "Gout"
+        },
+        {
+          "text": "Spondylitis"
+        },
+        {
+          "text": "Lupus"
+        },
+        {
+          "text": "Osteoarthritis"
+        }
+      ],
+      "slug": "rheumatology",
+      "menu_note": "1 Doctor · monthly",
+      "sort_order": 19,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Haematology",
+      "icon": "fa-vial",
+      "banner": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Blood",
+      "title_strong": "Disorders",
+      "lead": "Consultation for anaemia, bleeding and clotting problems, and abnormal blood counts.",
+      "chips": [
+        {
+          "text": "Anaemia clinic"
+        },
+        {
+          "text": "Blood count review"
+        },
+        {
+          "text": "Thalassaemia"
+        }
+      ],
+      "intro_title": "An abnormal blood count is <strong>a clue, not a diagnosis</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Low haemoglobin, low platelets or a high white count can have many causes. The haematologist works out which, starting with the computerised pathology report."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Anaemia"
+        },
+        {
+          "text": "Thalassaemia"
+        },
+        {
+          "text": "Low platelets"
+        },
+        {
+          "text": "Bleeding and clotting disorders"
+        },
+        {
+          "text": "Abnormal blood counts"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-droplet",
+          "title": "Anaemia Clinic",
+          "text": "Finding and treating the cause of low haemoglobin."
+        },
+        {
+          "icon": "fa-vial",
+          "title": "Blood Count Review",
+          "text": "Interpretation of abnormal CBC and further testing."
+        }
+      ],
+      "conditions_title": "Conditions we see",
+      "conditions_lead": "Clinic days are printed on each doctor's card. Call 96358 86822 between 4 and 6 PM to book a slot.",
+      "conditions": [
+        {
+          "text": "Anaemia"
+        },
+        {
+          "text": "Thalassaemia"
+        },
+        {
+          "text": "ITP"
+        },
+        {
+          "text": "Haemophilia"
+        },
+        {
+          "text": "Leukaemia work-up"
+        }
+      ],
+      "slug": "haematology",
+      "menu_note": "1 Doctor Available",
+      "sort_order": 20,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    },
+    {
+      "primary_cta": null,
+      "ghost_cta": null,
+      "show_in_menu": 1,
+      "name": "Neuropsychiatry",
+      "icon": "fa-brain",
+      "banner": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1600&auto=format&fit=crop",
+      "title_lead": "Mind &",
+      "title_strong": "Behaviour",
+      "lead": "Clinics three days a week for anxiety, depression, sleep problems, memory concerns and behaviour changes that follow neurological illness.",
+      "chips": [
+        {
+          "text": "Wed · Thu · Sun clinics"
+        },
+        {
+          "text": "Confidential"
+        },
+        {
+          "text": "Memory concerns"
+        }
+      ],
+      "intro_title": "The mind is part of <strong>the same body</strong>",
+      "intro_body": [
+        {
+          "paragraph": "Anxiety, low mood and poor sleep are medical problems with treatments that work. A neuropsychiatrist also sees the behaviour and memory changes that can follow a stroke, epilepsy or dementia."
+        }
+      ],
+      "checks": [
+        {
+          "text": "Anxiety and depression"
+        },
+        {
+          "text": "Sleep disorders"
+        },
+        {
+          "text": "Memory and dementia"
+        },
+        {
+          "text": "Seizure-related behaviour"
+        },
+        {
+          "text": "Addiction"
+        }
+      ],
+      "intro_img": "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?q=80&w=1000&auto=format&fit=crop",
+      "badge": null,
+      "procedures": [
+        {
+          "icon": "fa-comments",
+          "title": "Consultation",
+          "text": "Private assessment and a treatment plan."
+        },
+        {
+          "icon": "fa-brain",
+          "title": "Memory Clinic",
+          "text": "Assessment of forgetfulness and confusion in older adults."
+        }
+      ],
+      "conditions_title": "Conditions we see",
+      "conditions_lead": "Clinic days are printed on each doctor's card. Call 96358 86822 between 4 and 6 PM to book a slot.",
+      "conditions": [
+        {
+          "text": "Anxiety"
+        },
+        {
+          "text": "Depression"
+        },
+        {
+          "text": "Insomnia"
+        },
+        {
+          "text": "Dementia"
+        },
+        {
+          "text": "OCD"
+        },
+        {
+          "text": "Addiction"
+        }
+      ],
+      "slug": "psychiatry",
+      "menu_note": "1 Doctor Available",
+      "sort_order": 21,
+      "status": "published",
+      "updated_at": "2026-11-29 10:00:00",
+      "featured": 0,
+      "tone": null
+    }
+  ]
+}

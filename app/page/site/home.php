@@ -1,0 +1,560 @@
+<?php
+/**
+ * Home page — bento design. Rendered by HomeController after the shared head.
+ */
+
+$tel = static fn (array $p): string => 'tel:' . $p['digits'];
+$stat = static fn (string $key, string $fallback): string =>
+    isset($stats[$key]) ? $stats[$key]['value'] . $stats[$key]['suffix'] : $fallback;
+$num = static fn (string $key, int $fallback): int => (int) ($stats[$key]['value'] ?? $fallback);
+$rupee = static fn ($v): string => '₹' . number_format((float) $v);
+$url = static fn (string $path = ''): string => e(base_url($path));
+$asset = static fn (string $path): string => e(base_url('assets/' . $path));
+
+$reception = $site['reception'];
+$emergency = $site['emergency'];
+$street = $site['address'][1] ?? ($site['address'][0] ?? '');
+$deptCount = count($departments);
+$doctorCount = $doctorTotal ? $doctorTotal . '+' : $stat('doctors', '36+');
+$mapQuery = $site['lat'] && $site['lng'] ? $site['lat'] . ',' . $site['lng'] : implode(', ', $site['address']);
+$tones = ['tile--c2', '', 'tile--c3', 'tile--c4', ''];
+$defaults = bento_home_sections();
+$blocks = [];
+$S = static function (string $key, string $field) use ($sections, $defaults) {
+    $v = $sections[$key]['data'][$field] ?? null;
+    return ($v === null || $v === '' || $v === []) ? ($defaults[$key][1][$field] ?? '') : $v;
+};
+$T = static fn (string $key, string $field): string => e((string) $S($key, $field));
+$sections = array_intersect_key($sections, $defaults) ?: $defaults;
+unset($sections['hero']);
+
+$branchPicker = static fn () => App::render('site/bento/branch-picker', ['branches' => $branches]);
+
+$formHidden = static function () use ($csrf): void { ?>
+            <input type="hidden" name="_token" value="<?= e($csrf) ?>">
+            <input type="hidden" name="source" value="appointment">
+            <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<?php };
+?>
+
+<section class="hero" id="hero" aria-label="Welcome">
+  <video class="hero__video" muted playsinline loop preload="auto" poster="<?= $asset('video/hero-poster.jpg') ?>"
+         data-wide="<?= $asset('video/hero-wide.mp4') ?>" data-tall="<?= $asset('video/hero-tall.mp4') ?>"></video>
+  <div class="hero__tint"></div>
+  <div class="hero__rays" aria-hidden="true"></div>
+  <div class="doors" aria-hidden="true">
+    <div class="door door--l"></div><div class="door door--r"></div>
+    <div class="doors__logo"><img src="<?= e($site['logo']) ?>" alt=""></div>
+  </div>
+  <div class="wrap hero__inner">
+    <p class="hero__welcome"><?= $T('hero', 'welcome') ?></p>
+    <h1 class="hero__name" aria-label="<?= e($site['name']) ?>" translate="no">
+      <span class="w" data-split>The</span> <span class="w sun" data-split>Sun</span><br><span class="w" data-split>Hospital</span>
+    </h1>
+    <p class="hero__place"><?= e(strtr((string) $S('hero', 'lead'), ['{beds}' => $stat('beds', '204'), '{doctors}' => $doctorCount])) ?></p>
+    <div class="hero__actions">
+      <button class="btn btn--grad" data-open="dlg-book"><i class="fa-solid fa-calendar-check"></i> <?= $T('hero', 'primaryLabel') ?></button>
+      <a class="btn btn--ghost" href="<?= $url('doctors') ?>"><i class="fa-solid fa-user-doctor"></i> <?= $T('hero', 'ghostLabel') ?></a>
+    </div>
+  </div>
+  <div class="hero__ctrl">
+    <button type="button" id="replay" aria-label="Replay welcome"><i class="fa-solid fa-rotate-left"></i></button>
+    <button type="button" id="pause" aria-label="Pause video"><i class="fa-solid fa-pause"></i></button>
+  </div>
+</section>
+
+<div class="quick">
+  <div class="wrap quick__grid">
+    <button class="qt" style="--qt:var(--c1)" data-open="dlg-book">
+      <span class="qt__top"><i class="fa-solid fa-calendar-check"></i><span class="qt__go"><i class="fa-solid fa-arrow-right"></i></span></span>
+      <span class="qt__txt"><b>Book appointment</b><small>Reception calls you back within 2 hours.</small><em><?= $deptCount ?> specialities · <?= count($branches) ?> branches</em></span>
+      <i class="fa-solid fa-calendar-check qt__bg" aria-hidden="true"></i>
+    </button>
+    <a class="qt" style="--qt:var(--c4)" href="#doctors">
+      <span class="qt__top"><i class="fa-solid fa-user-doctor"></i><span class="qt__go"><i class="fa-solid fa-arrow-right"></i></span></span>
+      <span class="qt__txt"><b>Find a doctor</b><small>Search <?= e($doctorCount) ?> consultants by speciality.</small><em>Profiles &amp; OPD slots</em></span>
+      <i class="fa-solid fa-user-doctor qt__bg" aria-hidden="true"></i>
+    </a>
+    <a class="qt" style="--qt:var(--c2)" href="<?= e($tel($emergency)) ?>">
+      <span class="qt__top"><i class="fa-solid fa-truck-medical"></i><span class="qt__go"><i class="fa-solid fa-arrow-right"></i></span></span>
+      <span class="qt__txt"><b>Emergency</b><small>Walk in any hour — treatment before payment.</small><em><span translate="no"><?= e($emergency['number']) ?></span></em></span>
+      <i class="fa-solid fa-truck-medical qt__bg" aria-hidden="true"></i>
+    </a>
+    <a class="qt" style="--qt:var(--c3)" href="#packages">
+      <span class="qt__top"><i class="fa-solid fa-flask-vial"></i><span class="qt__go"><i class="fa-solid fa-arrow-right"></i></span></span>
+      <span class="qt__txt"><b>Lab tests</b><small>Same-day reports, home sample collection.</small><em>CBC from ₹299</em></span>
+      <i class="fa-solid fa-flask-vial qt__bg" aria-hidden="true"></i>
+    </a>
+  </div>
+  <div class="wrap">
+    <div class="pstrip">
+      <a class="pstrip__label" href="#insurance"><i class="fa-solid fa-shield-heart"></i><span>Cashless with <b><?= count($partners) ?> partners</b></span></a>
+      <div class="pstrip__view" aria-label="Cashless partners"><div class="marquee__track" data-partner-track></div></div>
+      <a class="pstrip__all" href="#insurance">See all <i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+  </div>
+</div>
+
+<?php ob_start(); ?>
+<section class="sec" id="today">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('today', 'title') ?></h2>
+      <p><?= $T('today', 'lead') ?></p>
+    </div>
+    <div class="bento">
+      <article class="tile tile--c2 s5 r3 t-emg">
+        <span class="live-dot">Open now</span>
+        <h3>Emergency is open — come straight in</h3>
+        <p>No appointment needed. A triage nurse and duty physician are on site every hour of the year, and treatment starts before any payment is discussed.</p>
+        <div class="chips" style="margin-top:6px"><span><i class="fa-solid fa-truck-medical"></i> <?= e($stat('ambulances', '6')) ?> ambulances</span><span><i class="fa-solid fa-heart-pulse"></i> 2 with advanced life support</span><span><i class="fa-solid fa-bed-pulse"></i> <?= e($stat('icu-beds', '34')) ?> ICU beds</span><span><i class="fa-solid fa-hospital"></i> 1 theatre kept free</span></div>
+        <a class="phone tile__foot" href="<?= e($tel($emergency)) ?>" translate="no"><i class="fa-solid fa-phone"></i> <?= e($emergency['number']) ?></a>
+      </article>
+      <article class="tile tile--sun s3 t-date">
+        <span class="tile__label" id="today-day">Today</span>
+        <span class="tile__big" id="today-date">—</span>
+      </article>
+      <article class="tile s4">
+        <span class="live-dot" id="opd-status" data-opd>General OPD</span>
+        <h3>General OPD</h3>
+        <p id="opd-text" style="color:var(--ink-2)">Monday to Saturday, 9am – 5pm. No appointment needed.</p>
+      </article>
+      <article class="tile tile--tint3 s4">
+        <span class="tile__ico" style="background:var(--c3);color:#fff"><i class="fa-solid fa-flask-vial"></i></span>
+        <h3>Lab reports the same day</h3>
+        <p style="color:var(--ink-2)">Delivered to your phone. Home sample collection in Bardhaman town — call before 9am.</p>
+      </article>
+      <article class="tile s3">
+        <span class="tile__ico"><i class="fa-solid fa-user-group"></i></span>
+        <h3>Visiting hours</h3>
+        <div class="t-hours"><span><b>Wards</b> 5 – 7pm</span><span><b>ICU</b> 6 – 6.30pm</span></div>
+      </article>
+      <article class="tile tile--c4 s3">
+        <span class="tile__ico"><i class="fa-solid fa-droplet"></i></span>
+        <h3>Dialysis</h3>
+        <p>16 stations, three shifts a day.</p>
+      </article>
+      <article class="tile tile--deep s2 m-half">
+        <span class="tile__ico"><i class="fa-solid fa-pills"></i></span>
+        <h3>Pharmacy</h3>
+        <p>Open 24 hours</p>
+      </article>
+      <article class="tile tile--tint1 s2 m-half">
+        <span class="tile__ico"><i class="fa-solid fa-square-parking"></i></span>
+        <h3>Parking</h3>
+        <p style="color:var(--ink-2)">Free, 60 cars</p>
+      </article>
+    </div>
+  </div>
+</section>
+<?php $blocks['today'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="about">
+  <div class="wrap bento">
+    <figure class="tile t-photo s7 r3" style="margin:0">
+      <video muted playsinline loop autoplay preload="none" poster="<?= $asset('image/herobg1.jpg') ?>" data-lazy-src="<?= $asset('video/hero-wide.mp4') ?>" aria-hidden="true"></video>
+      <figcaption><i class="fa-solid fa-location-dot"></i> <?= e($site['directions'] ?: $street) ?></figcaption>
+    </figure>
+    <article class="tile t-story s5 r2">
+      <h2><?= $T('about', 'title') ?></h2>
+      <p><?= $T('about', 'body') ?></p>
+      <p><?= $site['since'] !== '' ? 'Since ' . e($site['since']) . ' we’ve' : 'We’ve' ?> grown to <?= e($stat('beds', '204')) ?> beds, four operating theatres and a cath lab that runs every hour of the year — while keeping the habits patients tell us they value: doctors who explain in Bangla, and a daily call to the family.</p>
+      <a class="btn btn--line tile__foot" href="<?= $url('about') ?>" style="align-self:flex-start">Read our story</a>
+    </article>
+    <article class="tile tile--grad t-mission s5">
+      <h3>Our mission</h3>
+      <ul class="ticks">
+<?php foreach (bento_list((array) $S('about', 'mission')) as $m): ?>
+        <li><?= e($m) ?></li>
+<?php endforeach; ?>
+      </ul>
+    </article>
+    <figure class="tile tile--deep t-vision s6 r2" style="margin:0">
+      <figcaption>Our vision</figcaption>
+      <blockquote><?= $T('about', 'vision') ?></blockquote>
+      <img src="<?= e($site['logo']) ?>" alt="" class="t-vision__logo">
+    </figure>
+<?php foreach ([['beds', 204, 'Beds', 'c1'], ['doctors', 36, 'Doctors &amp; consultants', 'c4'], ['icu-beds', 34, 'ICU beds', 'c3'], ['staff', 240, 'Staff', 'c2']] as [$key, $fallback, $label, $tone]): ?>
+    <div class="tile tile--<?= $tone ?> s3 m-half"><span class="tile__big" data-count="<?= $num($key, $fallback) ?>" data-suffix="<?= e($stats[$key]['suffix'] ?? '') ?>"><?= e($stat($key, (string) $fallback)) ?></span><span class="tile__label"><?= $label ?></span></div>
+<?php endforeach; ?>
+  </div>
+</section>
+<?php $blocks['about'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="specialities">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= e(str_replace('{count}', (string) $deptCount, (string) $S('specialities', 'title'))) ?></h2>
+      <p><?= $T('specialities', 'lead') ?></p>
+    </div>
+    <div class="spec">
+      <aside class="spec__panel" id="spec-panel" aria-live="polite"></aside>
+      <div class="spec__grid" id="spec-grid" role="group" aria-label="Specialities"></div>
+    </div>
+  </div>
+</section>
+<?php $blocks['specialities'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="facilities">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('facilities', 'title') ?></h2>
+      <p><?= $T('facilities', 'lead') ?></p>
+    </div>
+    <div class="stack">
+      <article class="scard" style="--n:0">
+        <div class="scard__body">
+          <div class="scard__head"><span class="scard__ico"><i class="fa-solid fa-truck-medical"></i></span><span class="scard__count">1 / 4</span></div>
+          <h3>24×7 Emergency</h3>
+          <p>A resuscitation bay, triage nurse and duty physician on site every hour of the year. Come straight in — no appointment, no payment first.</p>
+          <ul class="scard__feats"><li><i class="fa-solid fa-heart-pulse"></i><span><b>Resuscitation bay</b>Monitored beds ready for cardiac and trauma cases.</span></li><li><i class="fa-solid fa-user-nurse"></i><span><b>Triage on arrival</b>A nurse sees you first and calls the right doctor.</span></li><li><i class="fa-solid fa-hand-holding-medical"></i><span><b>Treatment before payment</b>Billing comes to you afterwards.</span></li><li><i class="fa-solid fa-road"></i><span><b>Ambulance-only lane</b>Straight from the front gate to the emergency door.</span></li></ul>
+          <div class="scard__stats"><div><b>24×7</b><span>doctor on duty</span></div><div><b><?= e($stat('ambulances', '6')) ?></b><span>ambulances</span></div><div><b>2</b><span>with life support</span></div></div>
+          <div class="scard__btns"><a class="btn btn--white" href="<?= e($tel($emergency)) ?>" translate="no"><i class="fa-solid fa-phone"></i> <?= e($emergency['number']) ?></a><a class="btn btn--ghost" href="#emergency"><i class="fa-solid fa-diamond-turn-right"></i> How to reach us</a></div>
+        </div>
+        <div class="scard__img">
+          <img src="<?= $asset('video/still-1.jpg') ?>" alt="C-arm imaging unit in the operating theatre" loading="lazy">
+          <img class="scard__thumb" src="<?= $asset('image/herobg2.jpg') ?>" alt="" loading="lazy">
+          <div class="scard__badge"><b>24×7</b>open every day</div>
+        </div>
+      </article>
+      <article class="scard" style="--n:1">
+        <div class="scard__body">
+          <div class="scard__head"><span class="scard__ico"><i class="fa-solid fa-bed-pulse"></i></span><span class="scard__count">2 / 4</span></div>
+          <h3>Intensive care</h3>
+          <p><?= e($stat('icu-beds', '34')) ?> ICU beds across general, cardiac, neuro and neonatal units, with one-to-one nursing and a call to the family every evening.</p>
+          <ul class="scard__feats"><li><i class="fa-solid fa-heart"></i><span><b>Cardiac ICU</b>Post-angioplasty and post-bypass care beside the cath lab.</span></li><li><i class="fa-solid fa-brain"></i><span><b>Neuro ICU</b>Stroke and head-injury monitoring around the clock.</span></li><li><i class="fa-solid fa-baby"></i><span><b>NICU</b>Neonatal intensive care next to the maternity block.</span></li><li><i class="fa-solid fa-phone-volume"></i><span><b>Daily family update</b>A doctor calls you every evening, unprompted.</span></li></ul>
+          <div class="scard__stats"><div><b><?= e($stat('icu-beds', '34')) ?></b><span>ICU beds</span></div><div><b>1:1</b><span>nursing</span></div><div><b>6pm</b><span>visiting, one attendant</span></div></div>
+          <div class="scard__btns"><button class="btn btn--white" data-open="dlg-book" data-pick="medicine"><i class="fa-solid fa-calendar-check"></i> Book a consultation</button><a class="btn btn--ghost" href="<?= e($tel($reception)) ?>" translate="no"><i class="fa-solid fa-phone"></i> Call reception</a></div>
+        </div>
+        <div class="scard__img">
+          <img src="<?= $asset('image/herobg1.jpg') ?>" alt="Cath lab with imaging equipment" loading="lazy">
+          <img class="scard__thumb" src="<?= $asset('video/still-4.jpg') ?>" alt="" loading="lazy">
+          <div class="scard__badge"><b><?= e($stat('icu-beds', '34')) ?></b>ICU beds</div>
+        </div>
+      </article>
+      <article class="scard" style="--n:2">
+        <div class="scard__body">
+          <div class="scard__head"><span class="scard__ico"><i class="fa-solid fa-hospital"></i></span><span class="scard__count">3 / 4</span></div>
+          <h3>Operating theatres</h3>
+          <p>Four laminar-flow modular theatres, one kept free at all times for emergencies, plus a cath lab that runs every hour of the year.</p>
+          <ul class="scard__feats"><li><i class="fa-solid fa-heart-circle-bolt"></i><span><b>Heart &amp; vascular</b>Bypass, valve and aneurysm surgery on site.</span></li><li><i class="fa-solid fa-bone"></i><span><b>Joints &amp; spine</b>Knee and hip replacement, spine fixation.</span></li><li><i class="fa-solid fa-user-doctor"></i><span><b>Keyhole surgery</b>Gallbladder, hernia and appendix with small scars.</span></li><li><i class="fa-solid fa-hand-sparkles"></i><span><b>Reconstruction</b>Burns, hand and microvascular plastic surgery.</span></li></ul>
+          <div class="scard__stats"><div><b>4</b><span>modular theatres</span></div><div><b>1</b><span>always kept free</span></div><div><b>24×7</b><span>cath lab</span></div></div>
+          <div class="scard__btns"><a class="btn btn--white" href="#specialities"><i class="fa-solid fa-stethoscope"></i> Surgical specialities</a><button class="btn btn--ghost" data-open="dlg-book"><i class="fa-solid fa-calendar-check"></i> Book a surgeon</button></div>
+        </div>
+        <div class="scard__img">
+          <img src="<?= $asset('video/still-2.jpg') ?>" alt="Sterile supplies in the theatre store" loading="lazy">
+          <img class="scard__thumb" src="<?= $asset('image/herobg3.jpg') ?>" alt="" loading="lazy">
+          <div class="scard__badge"><b>4</b>theatres</div>
+        </div>
+      </article>
+      <article class="scard" style="--n:3">
+        <div class="scard__body">
+          <div class="scard__head"><span class="scard__ico"><i class="fa-solid fa-microscope"></i></span><span class="scard__count">4 / 4</span></div>
+          <h3>Lab &amp; imaging</h3>
+          <p>Pathology, microbiology and histopathology in one block, with digital X-ray, ultrasound, Doppler and CT read by a consultant radiologist.</p>
+          <ul class="scard__feats"><li><i class="fa-solid fa-vial"></i><span><b>Same-day reports</b>Most routine results reach your phone the same day.</span></li><li><i class="fa-solid fa-house-medical"></i><span><b>Home collection</b>Within Bardhaman town — call before 9am.</span></li><li><i class="fa-solid fa-x-ray"></i><span><b>CT, X-ray &amp; Doppler</b>Imaging in the same building as your doctor.</span></li><li><i class="fa-solid fa-user-doctor"></i><span><b>Consultant reporting</b>A radiologist reads your scan, not a technician.</span></li></ul>
+          <div class="scard__stats"><div><b>Same day</b><span>routine reports</span></div><div><b>₹299</b><span>CBC from</span></div><div><b>CT</b><span>on site</span></div></div>
+          <div class="scard__btns"><a class="btn btn--white" href="#packages"><i class="fa-solid fa-flask-vial"></i> Book a test</a><a class="btn btn--ghost" href="<?= e($tel($reception)) ?>" translate="no"><i class="fa-solid fa-phone"></i> Call the lab</a></div>
+        </div>
+        <div class="scard__img">
+          <img src="<?= $asset('video/still-3.jpg') ?>" alt="Patient monitor in the procedure room" loading="lazy">
+          <img class="scard__thumb" src="<?= $asset('video/still-1.jpg') ?>" alt="" loading="lazy">
+          <div class="scard__badge"><b>Same day</b>routine reports</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="bento" style="grid-auto-rows:auto">
+<?php foreach (array_slice($facilities, 0, 7) as $f): ?>
+      <article class="tile fac s3 m-half"><span class="tile__ico"><i class="fa-solid <?= e($f['icon'] ?: 'fa-hospital') ?>"></i></span><h3><?= e($f['title']) ?></h3><p><?= e($f['text']) ?></p></article>
+<?php endforeach; ?>
+      <a class="tile tile--c1 fac s3 m-half" href="<?= $url('facilities') ?>" style="text-decoration:none"><span class="tile__ico"><i class="fa-solid fa-arrow-right"></i></span><h3>All facilities</h3><p style="color:#fff;opacity:.9">Wards, theatres, ICU and more.</p></a>
+    </div>
+  </div>
+</section>
+<?php $blocks['facilities'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="doctors" data-has-doctors="<?= $doctorTotal ? '1' : '0' ?>"<?= $doctorTotal ? '' : ' hidden' ?>>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('doctors', 'title') ?></h2>
+      <div class="arrows">
+        <a class="btn btn--line" href="<?= $url('doctors') ?>">All doctors</a>
+        <button type="button" data-scroll="-1" aria-label="Previous doctors"><i class="fa-solid fa-arrow-left"></i></button>
+        <button type="button" data-scroll="1" aria-label="Next doctors"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="filters" id="doc-filters" role="group" aria-label="Filter by speciality"></div>
+    <div class="docs" id="docs"></div>
+  </div>
+</section>
+<?php $blocks['doctors'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('visit', 'title') ?></h2>
+      <p><?= $T('visit', 'lead') ?></p>
+    </div>
+    <ol class="steps">
+<?php foreach ((array) $S('visit', 'steps') as $i => $st): ?>
+      <li class="step"><i class="<?= ['fa-solid fa-phone', 'fa-solid fa-id-card', 'fa-solid fa-user-doctor', 'fa-solid fa-vial', 'fa-brands fa-whatsapp'][$i % 5] ?>"></i><h3><?= e($st['title'] ?? '') ?></h3><p><?= e($st['text'] ?? '') ?></p></li>
+<?php endforeach; ?>
+    </ol>
+  </div>
+</section>
+<?php $blocks['visit'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('packages', 'title') ?></h2>
+      <p><?= $T('packages', 'lead') ?></p>
+    </div>
+    <div class="bento" style="grid-auto-rows:auto">
+<?php foreach ($packages as $i => $pk): $hot = $i === (count($packages) > 1 ? 1 : -1); ?>
+      <article class="tile<?= $hot ? ' tile--grad' : '' ?> pk s<?= [1 => 12, 2 => 6][count($packages)] ?? 4 ?>">
+<?php if ($hot): ?>
+        <span class="pk__tag">Most booked</span>
+<?php endif; ?>
+        <span class="tile__ico"><i class="fa-solid <?= e($pk['icon'] ?: 'fa-clipboard-check') ?>"></i></span>
+        <h3><?= e(preg_replace('/\s+Package$/i', '', $pk['name'])) ?></h3>
+        <div class="pk__price"><?= $rupee($pk['discountPrice'] ?: $pk['price']) ?><?php if ($pk['discountPrice']): ?><s><?= $rupee($pk['price']) ?></s><?php endif; ?></div>
+        <ul>
+<?php foreach ((array) $pk['includes'] as $item): ?>
+          <li><?= e(is_array($item) ? ($item['item'] ?? '') : $item) ?></li>
+<?php endforeach; ?>
+        </ul>
+        <button class="btn <?= $hot ? 'btn--white' : 'btn--deep' ?>" data-open="dlg-book" data-pick="health-check" data-note="Package: <?= e($pk['name']) ?>">Book this check</button>
+      </article>
+<?php endforeach; ?>
+      <article class="tile s8">
+        <h3>Find a test</h3>
+        <label class="tests__search"><i class="fa-solid fa-magnifying-glass" style="color:var(--ink-2)"></i><span class="sr-only">Search tests</span><input id="test-q" type="search" placeholder="Try “thyroid” or “sugar”" autocomplete="off"></label>
+        <div class="tests__list" id="tests"></div>
+      </article>
+      <article class="tile tile--c3 s4">
+        <span class="tile__ico"><i class="fa-solid fa-house-medical"></i></span>
+        <h3>Home sample collection</h3>
+        <p>Within Bardhaman town. Call before 9am and we’ll collect the same day.</p>
+        <a class="btn btn--white tile__foot" href="<?= e($tel($reception)) ?>" style="align-self:flex-start" translate="no"><i class="fa-solid fa-phone"></i> <?= e($reception['number']) ?></a>
+      </article>
+    </div>
+  </div>
+</section>
+<?php $blocks['packages'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="insurance">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('insurance', 'title') ?></h2>
+      <p><?= $T('insurance', 'lead') ?></p>
+    </div>
+    <div class="partners">
+      <article class="tile tile--grad pt-count">
+        <span class="tile__ico"><i class="fa-solid fa-shield-heart"></i></span>
+        <span class="pt-count__n"><?= count($partners) ?></span>
+        <h3>cashless partners</h3>
+        <p>Government schemes, insurers and TPAs — get treated without paying up front.</p>
+        <ul class="ticks ticks--sm"><li>Pre-authorisation raised by our desk</li><li>Emergency treatment before payment</li></ul>
+        <button class="btn btn--white tile__foot" data-open="dlg-ins" style="align-self:flex-start"><i class="fa-solid fa-magnifying-glass"></i> Check your cover</button>
+      </article>
+      <div class="pt-schemes" id="pt-schemes"></div>
+      <article class="tile pt-ins">
+        <div class="pt-ins__head"><h3>Insurers &amp; TPAs</h3></div>
+        <div class="pt-grid" id="pt-ins"></div>
+      </article>
+    </div>
+  </div>
+</section>
+<?php $blocks['insurance'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<?php if ($testimonials): ?>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-logo" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></symbol>
+</svg>
+<section class="sec" id="stories" aria-labelledby="reviews-t">
+  <div class="wrap" id="testimonials">
+    <div class="sec-head">
+      <h2 id="reviews-t"><?= $T('stories', 'title') ?></h2>
+      <div class="arrows">
+        <button type="button" data-gr data-dir="-1" aria-label="Previous review"><i class="fa-solid fa-arrow-left"></i></button>
+        <button type="button" data-gr data-dir="1" aria-label="Next review"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="greviews">
+      <aside class="gsum">
+        <div class="gsum__brand"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#g-logo"/></svg><b>Google reviews</b></div>
+<?php if ($reviews): ?>
+        <div class="gsum__score"><span id="g-score"><?= e($reviews['score']) ?></span></div>
+        <div id="g-stars" data-rating="<?= e((string) $reviews['rating']) ?>"></div>
+        <p id="g-count"><?= $reviews['count'] ? e($reviews['countLabel']) . ' reviews' : 'Reviews on Google' ?></p>
+<?php endif; ?>
+<?php if (!empty($reviews['url'])): ?>
+        <div class="gsum__btns">
+          <a class="btn btn--grad" href="<?= e($reviews['url']) ?>" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> Read all on Google</a>
+        </div>
+<?php endif; ?>
+      </aside>
+      <div class="gcar-wrap">
+        <div class="pcar gcar" id="gcar" aria-roledescription="carousel" aria-label="Patient reviews">
+          <div class="pcar__track" id="gcar-track"></div>
+        </div>
+        <div class="pcar__dots" id="gcar-dots" role="group" aria-label="Choose review"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+<?php $blocks['stories'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="emergency">
+  <div class="wrap">
+    <div class="emg">
+      <div>
+        <h2><?= $T('emergency', 'title') ?></h2>
+        <ol class="emg__steps">
+<?php foreach ((array) $S('emergency', 'steps') as $st): ?>
+          <li><span><b><?= e($st['title'] ?? '') ?></b><span><?= e($st['text'] ?? '') ?></span></span></li>
+<?php endforeach; ?>
+        </ol>
+        <div class="emg__call">
+          <a class="btn btn--white" href="<?= e($tel($emergency)) ?>" translate="no"><i class="fa-solid fa-phone"></i> <?= e($emergency['number']) ?></a>
+          <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=<?= e(rawurlencode($mapQuery)) ?>" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Get directions</a>
+        </div>
+      </div>
+      <div class="emg__map">
+        <iframe title="Map to <?= e($site['name']) ?>" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=<?= e(rawurlencode($mapQuery)) ?>&amp;z=16&amp;output=embed"></iframe>
+        <p><i class="fa-solid fa-location-dot"></i><span><?= e(implode(', ', array_slice($site['address'], 1)) ?: implode(', ', $site['address'])) ?><?= $site['directions'] !== '' ? '. ' . e($site['directions']) : '' ?></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<?php $blocks['emergency'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<?php if ($posts): ?>
+<section class="sec" id="articles">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2><?= $T('articles', 'title') ?></h2>
+      <a class="btn btn--line" href="<?= $url('blog') ?>">All articles</a>
+    </div>
+    <div class="bento" style="grid-auto-rows:auto">
+<?php foreach (array_slice($posts, 0, max(1, (int) $S('articles', 'limit'))) as $i => $post):
+    $big = $i === 0;
+    $tone = $tones[$i % count($tones)];
+    $muted = $tone === '' ? ' style="color:var(--ink-2)"' : '';
+    $date = $post['publishedAt'] ? date('j M Y', strtotime($post['publishedAt'])) : '';
+?>
+      <a class="tile <?= $tone ?> post<?= $big ? ' post--big s6 r2' : ' s3' ?>" href="<?= $url('blog/' . $post['id']) ?>">
+<?php if ($post['categoryName']): ?>
+        <span class="post__cat"><?= e($post['categoryName']) ?></span>
+<?php endif; ?>
+        <h3><?= e($post['title']) ?></h3>
+<?php if ($big || $tone === ''): ?>
+        <p<?= $muted ?>><?= e($post['excerpt']) ?></p>
+<?php endif; ?>
+        <span class="post__meta"<?= $muted ?>><?php if ($big && $date): ?><span><?= e($date) ?></span><?php endif; ?><?php if ($post['readMinutes']): ?><span><?= (int) $post['readMinutes'] ?> min read</span><?php endif; ?></span>
+<?php if ($big): ?>
+        <i class="fa-solid fa-heart-pulse post__art" aria-hidden="true"></i>
+<?php endif; ?>
+      </a>
+<?php endforeach; ?>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+<?php $blocks['articles'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<?php if ($faqs): ?>
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div class="faq__side">
+      <div class="tile tile--sun" style="min-height:180px">
+        <h2 style="font-size:clamp(1.8rem,3vw,2.5rem)"><?= $T('faq', 'title') ?></h2>
+      </div>
+      <div class="tile tile--deep">
+        <h3>Still not sure?</h3>
+        <p style="opacity:.85">Message reception on WhatsApp — someone replies during OPD hours.</p>
+        <a class="btn btn--white" href="https://wa.me/<?= e(ltrim($site['whatsapp'], '+')) ?>" target="_blank" rel="noopener" style="align-self:flex-start"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="faq__list">
+<?php foreach ($faqs as $i => $faq): ?>
+      <details<?= $i === 0 ? ' open' : '' ?>><summary><?= e($faq['question']) ?></summary><?= $faq['answer'] ?></details>
+<?php endforeach; ?>
+    </div>
+  </div>
+</section>
+<?php endif; ?>
+<?php $blocks['faq'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="book">
+      <div class="book__l">
+        <h2><?= $T('contact', 'title') ?></h2>
+        <p><?= $T('contact', 'lead') ?></p>
+        <div class="book__lines" translate="no">
+          <a href="<?= e($tel($reception)) ?>"><i class="fa-solid fa-phone"></i> <?= e($reception['number']) ?> · Reception</a>
+          <a href="<?= e($tel($emergency)) ?>"><i class="fa-solid fa-truck-medical"></i> <?= e($emergency['number']) ?> · Emergency</a>
+<?php if ($site['email'] !== ''): ?>
+          <a href="mailto:<?= e($site['email']) ?>"><i class="fa-solid fa-envelope"></i> <?= e($site['email']) ?></a>
+<?php endif; ?>
+        </div>
+<?php if (count($branches) > 1): ?>
+        <div class="branch-tiles">
+<?php foreach ($branches as $i => $b): ?>
+          <div><i class="fa-solid fa-<?= $i === 0 ? 'hospital' : 'house-medical' ?>"></i><span><b><?= e($b['name']) ?></b><?= e($b['address']) ?></span></div>
+<?php endforeach; ?>
+        </div>
+<?php endif; ?>
+      </div>
+      <div class="book__r">
+        <form class="form" data-form method="post" action="<?= e($action) ?>" novalidate>
+<?php $formHidden(); ?>
+          <label>Your name<input required name="name" autocomplete="name" placeholder="Full name"></label>
+          <label>Phone<input required name="phone" type="tel" autocomplete="tel" inputmode="numeric" pattern="[0-9+ ]{10,14}" placeholder="10-digit mobile"></label>
+<?php $branchPicker(); ?>
+          <label class="full">Speciality<select name="department" data-dept-select></select></label>
+          <label class="full">Preferred date<input type="date" name="date"></label>
+          <label class="full">Anything we should know? (optional)<textarea name="message" rows="2"></textarea></label>
+          <button class="btn btn--grad full" type="submit"><i class="fa-solid fa-paper-plane"></i> Request a call-back</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<?php $blocks['contact'] = ob_get_clean(); ?>
+
+<?php ob_start(); ?>
+<section class="sec" id="partners" aria-labelledby="partners-t">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="partners-t"><?= $T('partners', 'title') ?></h2>
+      <div class="arrows">
+        <button type="button" data-pc data-dir="-1" aria-label="Previous partner"><i class="fa-solid fa-arrow-left"></i></button>
+        <button type="button" data-pc data-dir="1" aria-label="Next partner"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+    <div class="pcar" id="pcar" aria-roledescription="carousel">
+      <div class="pcar__track" id="pcar-track"></div>
+    </div>
+    <div class="pcar__dots" id="pcar-dots" role="group" aria-label="Choose partner"></div>
+  </div>
+</section>
+<?php $blocks['partners'] = ob_get_clean(); ?>
+
+<?php foreach (array_keys($sections) as $key) { echo $blocks[$key] ?? ''; } ?>

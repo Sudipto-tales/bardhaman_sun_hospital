@@ -1,0 +1,98 @@
+{
+  "table": "facilities",
+  "key": "slug",
+  "refs": {},
+  "json": [],
+  "rows": [
+    {
+      "slug": "fac-001",
+      "icon": "fa-truck-medical",
+      "title": "24-Hour Hospital",
+      "text": "Admissions and emergency care round the clock at both buildings. Emergency: 94341 88262.",
+      "image": null,
+      "sort_order": 1,
+      "status": "published"
+    },
+    {
+      "slug": "fac-002",
+      "icon": "fa-wave-square",
+      "title": "USG-4D & Doppler",
+      "text": "4D ultrasound for pregnancy scans, and Doppler studies of blood flow — at Unit-1.",
+      "image": null,
+      "sort_order": 2,
+      "status": "published"
+    },
+    {
+      "slug": "fac-003",
+      "icon": "fa-flask-vial",
+      "title": "Computerised Pathology",
+      "text": "Blood, urine and other laboratory tests, processed and reported by computer.",
+      "image": null,
+      "sort_order": 3,
+      "status": "published"
+    },
+    {
+      "slug": "fac-004",
+      "icon": "fa-circle-dot",
+      "title": "Ultrasonography",
+      "text": "Abdominal, pelvic and obstetric ultrasound at Seba Polyclinic.",
+      "image": null,
+      "sort_order": 4,
+      "status": "published"
+    },
+    {
+      "slug": "fac-005",
+      "icon": "fa-heart-pulse",
+      "title": "ECG & Echocardiography",
+      "text": "Heart rhythm tracing and ultrasound of the heart, on site.",
+      "image": null,
+      "sort_order": 5,
+      "status": "published"
+    },
+    {
+      "slug": "fac-006",
+      "icon": "fa-person-running",
+      "title": "TMT & Holter Monitoring",
+      "text": "Treadmill stress test, and 24-hour ECG recording for palpitations and blackouts.",
+      "image": null,
+      "sort_order": 6,
+      "status": "published"
+    },
+    {
+      "slug": "fac-007",
+      "icon": "fa-brain",
+      "title": "EEG & Polysomnography",
+      "text": "Brain-wave recording for seizures, and an overnight sleep study for snoring and sleep apnoea.",
+      "image": null,
+      "sort_order": 7,
+      "status": "published"
+    },
+    {
+      "slug": "fac-008",
+      "icon": "fa-lungs",
+      "title": "Pulmonary Function Test",
+      "text": "Measures lung capacity and airflow for asthma and COPD.",
+      "image": null,
+      "sort_order": 8,
+      "status": "published"
+    },
+    {
+      "slug": "fac-009",
+      "icon": "fa-magnifying-glass",
+      "title": "Colonoscopy & ERCP",
+      "text": "Endoscopic examination of the bowel, and ERCP for bile-duct and pancreatic stones.",
+      "image": null,
+      "sort_order": 9,
+      "status": "published"
+    },
+    {
+      "slug": "fac-010",
+      "icon": "fa-kit-medical",
+      "title": "Laparoscopic Surgery",
+      "text": "Keyhole surgery for gallbladder, hernia, appendix and gynaecological operations — at Unit-1.",
+      "image": null,
+      "sort_order": 10,
+      "status": "published"
+    }
+  ]
+}
